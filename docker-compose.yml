@@ -1,0 +1,24 @@
+services:
+  quantlab:
+    build: .
+    image: quantlab-pro:0.1.0
+    ports:
+      - "8000:8000"
+    environment:
+      QUANTLAB_ENV: production
+      QUANTLAB_TZ: Asia/Shanghai
+      QUANTLAB_DATA_PROVIDER: tencent
+      QUANTLAB_DB_PATH: /app/data/quantlab.duckdb
+      QUANTLAB_SYNC_ENABLED: "true"
+      QUANTLAB_ADMIN_TOKEN: ""
+    volumes:
+      - quantlab-data:/app/data
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request;urllib.request.urlopen('http://127.0.0.1:8000/api/health',timeout=3)"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+
+volumes:
+  quantlab-data:
