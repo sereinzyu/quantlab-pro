@@ -1,0 +1,66 @@
+"""QuantLab Pro 单端口 HTTP 应用：FastAPI API + 前端静态产物。"""
+from __future__ import annotations
+import logging
+from contextlib import asynccontextmanager
+from pathlib import Path
+
+from fastapi import FastAPI, Request
+from fastapi.responses import FileResponse, JSONResponse
+from fastapi.staticfiles import StaticFiles
+from slowapi import Limiter, _rate_limit_exceeded_handler
+from slowapi.errors import RateLimitExceeded
+from slowapi.util import get_remote_address
+
+from app.api import market, system
+from app.core.config import settings
+from app.core.errors import install_error_handlers
+from app.database import connection
+from app.scheduler import jobs
+
+logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s %(message)s")
+log = logging.getLogger("quantlab")
+ROOT = Path(__file__).resolve().parents[3]
+DIST = ROOT / "frontend" / "dist"
+
+limiter = Limiter(key_func=get_remote_address, default_limits=["60/minute"])
+
+
+@asynccontextmanager
+async def lifespan(app: FastAPI):
+    connection.get_conn()
+    jobs.start_scheduler()
+    log.info("QuantLab Pro started, provider=%s", settings.provider)
+    yield
+    jobs.stop_scheduler()
+    connection.close_conn()
+
+
+app = FastAPI(title="QuantLab Pro", version="0.1.0",
+              description="A 股量化研究平台（个人研究与求职展示作品，非实盘交易系统）",
+              lifespan=lifespan)
+app.state.limiter = limiter
+app.add_exception_handler(RateLimitExceeded, _rate_limit_exceeded_handler)
+install_error_handlers(app)
+app.include_router(system.router)
+app.include_router(market.router)
+
+
+@app.get("/api/ping")
+def ping():
+    return {"pong": True}
+
+
+# 单端口托管前端产物（若已构建）
+if (DIST / "assets").is_dir():
+    app.mount("/assets", StaticFiles(directory=DIST / "assets"), name="assets")
+
+
+@app.get("/{full_path:path}", include_in_schema=False)
+def spa_fallback(full_path: str):
+    if full_path.startswith(("api/", "docs", "openapi.json", "redoc")):
+        return JSONResponse(status_code=404, content={"ok": False, "error": "接口不存在"})
+    index = DIST / "index.html"
+    if index.exists():
+        return FileResponse(index)
+    return JSONResponse(status_code=200, content={"ok": True, "app": "QuantLab Pro",
+        "message": "前端产物尚未构建，API 已就绪。访问 /docs 查看接口文档。"})
