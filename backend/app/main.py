@@ -11,7 +11,7 @@ from slowapi import Limiter, _rate_limit_exceeded_handler
 from slowapi.errors import RateLimitExceeded
 from slowapi.util import get_remote_address
 
-from app.api import market, system, indicators, backtest
+from app.api import market, system, indicators, backtest, analytics, sentiment
 from app.core.config import settings
 from app.core.errors import install_error_handlers
 from app.database import connection
@@ -45,6 +45,8 @@ app.include_router(system.router)
 app.include_router(market.router)
 app.include_router(indicators.router)
 app.include_router(backtest.router)
+app.include_router(analytics.router)
+app.include_router(sentiment.router)
 
 
 @app.get("/api/ping")
