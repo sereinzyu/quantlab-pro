@@ -19,8 +19,8 @@ def isolated_db(tmp_path, monkeypatch):
     connection.close_conn()
 
 
-@pytest.fixture(scope="module")
-def client():
+@pytest.fixture()
+def client(isolated_db):
     with TestClient(app) as c:
         yield c
 
