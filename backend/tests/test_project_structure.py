@@ -23,10 +23,10 @@ def test_requirements_are_pinned():
 
 def test_no_secrets_in_tracked_config():
     env = (ROOT / ".env.example").read_text()
-    assert "github_pat_" not in env
+    assert not re.search(r"(gh[pousr]_|github_pat_)[A-Za-z0-9_]{20,}", env)
     assert not re.search(r"HITHINK_API_KEY=\S+", env)
     text = "\n".join(p.read_text() for p in ROOT.rglob("*.md") if ".git" not in str(p))
-    assert "github_pat_" not in text
+    assert not re.search(r"(gh[pousr]_|github_pat_)[A-Za-z0-9_]{20,}", text)
 
 
 def test_gitignore_protects_data_and_env():

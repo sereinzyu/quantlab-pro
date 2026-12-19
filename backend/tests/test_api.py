@@ -39,7 +39,8 @@ def test_no_secrets_in_public_endpoints(client):
     for path in ["/api/health", "/api/system/info", "/api/system/providers",
                  "/api/system/limits", "/api/data/status", "/openapi.json"]:
         body += client.get(path).text
-    assert "github_pat_" not in body
+    import re
+    assert not re.search(r"(gh[pousr]_|github_pat_)[A-Za-z0-9_]{20,}", body)
     assert "HITHINK_API_KEY" not in body or "你的" in body
 
 
