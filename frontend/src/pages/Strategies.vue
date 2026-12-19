@@ -5,7 +5,7 @@ import StateBlock from '../components/StateBlock.vue'
 import EChart from '../components/EChart.vue'
 import { api, errorMessage } from '../api/client'
 const form = ref({ code: '600519', strategy: 'ma_cross', start: '2024-01-01', end: '2026-12-31',
-  fast: 5, slow: 20, initial_capital: 100000, fee_rate: 0.0003, tax_rate: 0.001, slippage: 0.001 })
+  fast: 5, slow: 20, initial_capital: 1000000, fee_rate: 0.0003, tax_rate: 0.001, slippage: 0.001 })
 const result = ref<any>(null); const loading = ref(false); const error = ref('')
 const history = ref<any[]>([])
 async function run() {
@@ -50,6 +50,7 @@ onMounted(async () => { try { history.value = await api.backtests() } catch (e) 
             <el-descriptions :column="2" border size="small">
               <el-descriptions-item v-for="(v,k) in result.metrics" :key="k" :label="String(k)">{{ v }}</el-descriptions-item>
             </el-descriptions>
+            <div v-if="result.no_trade_reason" style="margin-top:10px;color:#ffb4b4">{{ result.no_trade_reason }}</div>
             <div v-if="result.disclosures?.length" style="margin-top:10px">
               <p class="muted" v-for="(d,i) in result.disclosures" :key="i">· {{ d }}</p>
             </div>

@@ -11,7 +11,7 @@ def upsert_stock_basic(code: str, name: str, exchange: str, is_index: bool, sour
     with transaction() as con:
         con.execute("""INSERT INTO stock_basic VALUES (?,?,?,?,?,current_timestamp)
             ON CONFLICT (code) DO UPDATE SET name=excluded.name, exchange=excluded.exchange,
-            is_index=excluded.is_index, source=excluded.source, updated_at=current_timestamp""",
+            is_index=excluded.is_index, source=excluded.source, updated_at=excluded.updated_at""",
             [code, name, exchange, is_index, source])
 
 
@@ -91,7 +91,7 @@ def recent_syncs(limit: int = 20) -> list[dict]:
 
 def save_backtest(run_id: str, result: dict) -> None:
     with transaction() as con:
-        con.execute("""INSERT INTO backtest_results VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,current_timestamp)
+        con.execute("""INSERT INTO backtest_results VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,current_timestamp)
             ON CONFLICT (run_id) DO NOTHING""",
             [run_id, result.get("code"), result.get("strategy"), json.dumps(result.get("params"), ensure_ascii=False),
              result.get("start_date"), result.get("end_date"), result.get("initial_capital"),

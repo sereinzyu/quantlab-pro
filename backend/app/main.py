@@ -19,7 +19,7 @@ from app.scheduler import jobs
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s %(message)s")
 log = logging.getLogger("quantlab")
-ROOT = Path(__file__).resolve().parents[3]
+ROOT = Path(__file__).resolve().parents[2]
 DIST = ROOT / "frontend" / "dist"
 
 limiter = Limiter(key_func=get_remote_address, default_limits=["60/minute"])

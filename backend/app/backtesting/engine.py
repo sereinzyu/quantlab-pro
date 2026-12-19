@@ -19,6 +19,7 @@ DEFAULT_DISCLOSURES = [
     "涨跌停限制按主板 10% / 创业板与科创板 20% 近似，ST 股 5% 与新股上市前 5 日无涨跌幅规则未建模。",
     "交易日历以数据源实际返回的交易日为准，未使用官方节假日日历；停牌日因无日K而不参与撮合。",
     "未接入逐笔/集合竞价数据，成交价以次日开盘价加滑点近似，不等同于真实撮合。",
+    "最小交易单位 100 股：若虚拟初始资金不足以买入 100 股，则该策略无成交（真实规则，非功能异常）。",
     "回测仅用于历史模拟，不连接真实交易账户，不涉及真实资金。",
 ]
 
@@ -101,9 +102,14 @@ def run_backtest(code: str, strategy: str, bars: list[dict], params: dict,
     rid = hashlib.sha1(json.dumps([code, strategy, params, bars[0]["trade_date"],
                                   bars[-1]["trade_date"], initial_capital, fee_rate,
                                   tax_rate, slippage], sort_keys=True).encode()).hexdigest()[:16]
+    no_trade = None
+    if not trades:
+        min_cost = min((b["open"] * 100 for b in bars), default=0)
+        no_trade = ("无成交：虚拟初始资金不足以买入 100 股最小单位，或策略区间内未产生有效信号。"
+                    f"区间内最低 100 股成本约 {min_cost:.0f} 元。可提高初始资金或调整参数/区间。")
     return {"run_id": rid, "code": code, "strategy": strategy, "params": params,
             "start_date": bars[0]["trade_date"], "end_date": bars[-1]["trade_date"],
             "initial_capital": initial_capital, "fee_rate": fee_rate, "tax_rate": tax_rate,
             "slippage": slippage, "metrics": metrics, "equity_curve": equity_curve,
             "trades": trades, "sample_split": is_oos, "disclosures": DEFAULT_DISCLOSURES,
-            "source": "DuckDB 历史日K（数据源见 /api/data/status）"}
+            "source": "DuckDB 历史日K（数据源见 /api/data/status）", "no_trade_reason": no_trade}

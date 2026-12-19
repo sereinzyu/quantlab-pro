@@ -6,6 +6,19 @@ from fastapi.testclient import TestClient
 from app.main import app
 
 
+@pytest.fixture(autouse=True)
+def isolated_db(tmp_path, monkeypatch):
+    """API 测试使用独立 DuckDB 文件，避免与外部同步进程争用同一文件。"""
+    import app.core.config as cfg
+    from dataclasses import replace
+    from app.database import connection
+    connection.close_conn()
+    monkeypatch.setattr(cfg, "settings", replace(cfg.settings, db_path=str(tmp_path / "api.duckdb")))
+    monkeypatch.setattr(connection, "settings", cfg.settings)
+    yield
+    connection.close_conn()
+
+
 @pytest.fixture(scope="module")
 def client():
     with TestClient(app) as c:
