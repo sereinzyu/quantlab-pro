@@ -11,7 +11,7 @@ from slowapi import Limiter, _rate_limit_exceeded_handler
 from slowapi.errors import RateLimitExceeded
 from slowapi.util import get_remote_address
 
-from app.api import market, system
+from app.api import market, system, indicators
 from app.core.config import settings
 from app.core.errors import install_error_handlers
 from app.database import connection
@@ -43,6 +43,7 @@ app.add_exception_handler(RateLimitExceeded, _rate_limit_exceeded_handler)
 install_error_handlers(app)
 app.include_router(system.router)
 app.include_router(market.router)
+app.include_router(indicators.router)
 
 
 @app.get("/api/ping")
