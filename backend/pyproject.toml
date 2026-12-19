@@ -1,0 +1,13 @@
+[project]
+name = "quantlab-pro-backend"
+version = "0.1.0"
+description = "A-share quantitative research platform backend"
+requires-python = ">=3.11,<3.12"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q -p no:pylama"
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 110

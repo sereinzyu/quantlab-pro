@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Node / Vite
+node_modules/
+dist/
+.vite/
+*.tsbuildinfo
+
+# 数据与密钥（禁止提交）
+data/*.duckdb
+data/*.duckdb.wal
+data/*.parquet
+data/*.csv
+data/cache/
+.env
+.env.*
+!.env.example
+*.log
+logs/
+
+# 编辑器 / 系统
+.DS_Store
+.idea/
+.vscode/
