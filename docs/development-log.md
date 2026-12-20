@@ -15,9 +15,34 @@
 | 修复 | `11bb8c6` | DuckDB upsert 语法、静态目录路径、最小交易单位披露 | 全量测试通过 |
 | Phase 10 | `19ace6d` | GitHub Actions CI、测试隔离 | 后端 `49 passed, 1 skipped` |
 | Phase 11 | `45cb16b` | Dockerfile、Compose、开发启动脚本 | 本地单端口端到端验证 |
-| Phase 12 | 本提交 | 完整文档、架构/API/部署/开发记录、5 张真实运行截图 | 公网 HTTPS 站点实测 |
+| Phase 12 | `726b579` | 完整文档、架构/API/部署/开发记录、5 张真实运行截图 | 公网 HTTPS 站点实测 |
+| 第二阶段 | `ddf9bb5` | 浅色主题、三态响应式与穿模修复、四类可插拔 provider、公网/本地隔离、模拟 OHLCV 演示数据、文档与截图更新 | 后端 59 passed；前端 build + vitest 3 passed；Playwright 545/545 断言通过 |
 
-## 真实测试结果（最后一次全量）
+## 真实测试结果（第二阶段最后一次全量）
+
+```
+后端: 59 passed, 4 warnings   （QUANTLAB_SYNC_ENABLED=0 python -m pytest -q）
+前端: 3 passed (vitest)；vue-tsc --noEmit 与 vite build 通过
+浏览器: 545 passed / 545，0 失败、0 console error、0 HTTP 5xx（Playwright + Chromium）
+并发: 12 线程 × 120 次 /api/data/manifest 全部 200
+```
+
+浏览器测试覆盖 360×800 / 375×812 / 390×844 / 412×915 / 768×1024 / 1024×768 /
+1440×900 及 720×360 手机横屏、844×390 平板横屏、360×800 竖屏复测；
+每个视口逐页检查 8 个页面（hash 路由断言生效），并验证抽屉、折叠、表格、图表、
+弹层、表单单列、数据标注与完整交互流程。详见 `docs/responsive-test.md` 与
+`docs/responsive-test-results.json`。
+
+第二阶段测试中发现并修复的真实 bug：
+
+1. `/api/data/manifest` 偶发 500：DuckDB 单连接被线程池共享，读结果集串扰 →
+   改为单实例 + 每线程 `cursor()` 独立连接 + 事务锁。
+2. 绩效页与历史回测记录空白：`/api/backtest/list` 返回 `{"runs": [...]}`，前端未解包 →
+   `api/client.ts` 统一解包为数组。
+3. 第一轮浏览器测试用 `/path` 访问，因前端是 hash 路由实际全部停在首页 →
+   改为 `/#/path` 并逐页断言路由生效，才真正覆盖所有页面。
+
+## 第一版真实测试结果（历史）
 
 ```
 后端: 49 passed, 1 skipped, 4 warnings in 33.05s   （skip 为腾讯 WAF 偶发 501 的真实网络结果）
@@ -38,3 +63,6 @@
 - DuckDB 单写进程约束：跨进程同时打开同一文件会触发文件锁冲突，部署只运行一个 worker。
 - 数据源无授权或无覆盖的统计项在页面明确显示「不可用」，不推断、不伪造。
 - skfolio 与原生 TA-Lib 在本环境的版本兼容问题见 README「依赖版本兼容性实测」。
+- 公网演示使用明确标注的模拟 OHLCV，不是真实行情；GSAS 开放基准数据集仅有致谢要求、
+  无明确公开展示授权、目录实测 403、数据截止 2020.3，故未用于公网（见 `data-sources.md`）。
+- 公网/本地研究数据物理隔离，公网镜像不含未授权数据与任何凭据。
