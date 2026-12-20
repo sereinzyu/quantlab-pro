@@ -91,3 +91,21 @@ python -m uvicorn app.main:app --host 0.0.0.0 --port 3000
 - Playwright 真实浏览器测试覆盖 7 个要求视口 + 手机横竖屏 + 交互流程，报告见 `responsive-test.md`。
 - 凭据检查：仓库、`.env.example`、Docker/Compose、CI 与部署环境均无明文令牌；
   `.token` / `askpass.sh` 仅存在于沙箱外的工作目录，不在仓库内。
+
+### 公网 HTTPS 复验（重新部署后）
+
+发布地址：`https://aeb70d2ce32eb7dc2.app.workbuddy.host/?sharecode=UTUOCS2AIK`（与第一阶段同一链接，`verified=true`）。
+
+| 检查项 | 结果 |
+| --- | --- |
+| 首页 / `api/health` / `api/data/manifest` / `api/system/providers` | HTTP 200 |
+| 指数 / 搜索 / 日K / 指标 / 情绪 / 回测列表 / `/docs` | HTTP 200 |
+| manifest 关键字段 | `active_provider=demo`、`simulated_ohlcv`、`is_simulated=true`、`seed=20261220`、范围 `2023-01-03~2026-12-18`、隔离规则生效 |
+| 库内覆盖 | 12408 行日 K / 12 标的 |
+| 策略回测 POST | 200，返回 `run_id=30c96194d24dca2f`、`data_type=simulated_ohlcv` |
+| 绩效指标 / CSV 报告 / HTML 报告 | 200；HTML 报告已改为浅色模板 |
+| 公网桌面浏览器（1440×900） | 无横向溢出、侧栏 0–220、主内容 220–1440、数据标注条可见、0 console error |
+| 公网手机浏览器（390×844） | 侧栏在屏外、主内容 0–390、汉堡打开抽屉、点导航自动关闭并跳转 `#/terminal`、0 console error |
+
+公网浏览器截图：`docs/screenshots/public-desktop.png`、`public-mobile.png`、
+`public-mobile-drawer.png`。

@@ -97,3 +97,13 @@ console_errors: 0, http5xx: 0
    导致绩效页与历史回测记录空白。`api/client.ts` 统一解包后绩效指标卡与交易明细正常渲染。
 3. **hash 路由误判**：第一轮测试用 `/path` 访问，实际全部停在 `#/overview`；
    已改为 `/#/path` 并逐页断言路由生效，测试才真正覆盖所有页面。
+
+## 公网 HTTPS 复验（重新部署后）
+
+对公网地址再做一次真实浏览器验证：
+
+- 桌面 1440×900：`scrollWidth=1440=innerWidth`，侧栏 `[0,220]`、主内容 `[220,1440]`，
+  数据标注条可见，0 console error / 0 HTTP 4xx-5xx。
+- 手机 390×844：侧栏 `[-264,0]` 在屏外、主内容 `[0,390]`，汉堡打开抽屉成功，
+  点击导航后跳转 `#/terminal` 且抽屉自动关闭。
+- 截图：`public-desktop.png`、`public-mobile.png`、`public-mobile-drawer.png`。

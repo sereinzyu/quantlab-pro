@@ -57,6 +57,14 @@
 总收益 6.77%）、绩效指标与 CSV/HTML 报告 200、手机端 UA 200、刷新后 cookie 保持 API 200、
 `/docs` 200。截图见 `docs/screenshots/`。
 
+## 第二阶段公网部署验证（2026-12-20）
+
+重新发布后公网地址不变：`https://aeb70d2ce32eb7dc2.app.workbuddy.host/?sharecode=UTUOCS2AIK`（`verified=true`）。
+逐项实测：首页与各 API 全 200；manifest 显示 `demo / simulated_ohlcv / is_simulated=true / seed=20261220`；
+库内 12408 行日 K / 12 标的；公网回测 POST 成功；绩效指标、CSV 与 HTML 报告 200（HTML 报告已浅色化）。
+公网 Playwright 桌面与手机验证：无横向溢出、无 console error，桌面侧栏不与主内容重叠，
+手机端抽屉默认隐藏且点击导航自动关闭。截图见 `docs/screenshots/public-*.png`。
+
 ## 已知限制（如实记录）
 
 - 腾讯行情 WAF 偶发 501，靠 tenacity 重试缓解；生产环境应改用已获授权的同花顺接口。
