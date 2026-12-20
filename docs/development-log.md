@@ -94,3 +94,19 @@
   Playwright + Chromium `198/198` 断言通过，0 失败、0 console error，
   覆盖 360×800 / 390×844 / 430×932 / 手机横屏 / 桌面居中布局与完整交互流程。
 - 详见 `docs/mobile-test.md`、`docs/mobile-test-results.json` 与 `docs/screenshots/mobile-*.png`。
+
+### 第三阶段公网发布修复与线上复验
+
+- 首次重新发布后出现公网全路径 `404 page not found`：发布脚本在快速就绪探测失败时，
+  把 `getPorts` 返回的 `8089`（沙箱 sync_server 端口）误判为应用真实监听端口，
+  据此重写自启动并发布；uvicorn 绑定 8089 冲突退出，而 sync_server 的 `<500` 响应
+  让 `verified=true` 误报成功，网关转发到 8089 导致 404。
+- 修复：启动命令把端口固定为 `3000`（不再依赖 `$PORT` 展开），并设
+  `QUANTLAB_BOOTSTRAP_ENABLED=0` 缩短启动时间，使首次就绪探测在 5s 内直接命中 3000，
+  不进入误判分支。平台自启动日志确认 `Uvicorn running on http://0.0.0.0:3000`。
+- 公网地址不变：`https://aeb70d2ce32eb7dc2.app.workbuddy.host/?sharecode=UTUOCS2AIK`。
+  带 sharecode cookie 端到端复验：首页与 13 个接口全部 HTTP 200。
+- `scripts/mobile_browser_test.py` 增加 `QUANTLAB_RSC_COOKIE` 注入，直接对线上地址跑完整
+  Playwright 断言：`TOTAL=198 PASSED=198 FAILED=0 CONSOLE_ERRORS=0`，
+  `docs/mobile-test-results.json` 的 `base` 记录为线上 HTTPS 地址；
+  六张 `mobile-*.png` 截图均由线上真实行情重新生成。

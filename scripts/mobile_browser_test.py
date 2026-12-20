@@ -9,9 +9,12 @@ from __future__ import annotations
 import json
 import os
 import pathlib
+from urllib.parse import urlparse
 from playwright.sync_api import sync_playwright
 
 BASE = os.environ.get("QUANTLAB_BASE_URL", "http://127.0.0.1:3000").rstrip("/")
+# 公网复验：发布平台通过 __wb_rsc cookie 放行，未注入时首访会返回 404。
+RSC_COOKIE = os.environ.get("QUANTLAB_RSC_COOKIE", "").strip()
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 OUT = ROOT / "docs" / "screenshots"
 OUT.mkdir(parents=True, exist_ok=True)
@@ -65,12 +68,21 @@ def attach(page, vp):
             if r.status >= 400 else None)
 
 
+def apply_cookies(ctx):
+    """公网地址需要注入发布平台的 __wb_rsc cookie，否则首访被网关拦为 404。"""
+    if RSC_COOKIE:
+        host = urlparse(BASE).hostname or ""
+        ctx.add_cookies([{"name": "__wb_rsc", "value": RSC_COOKIE,
+                          "domain": host, "path": "/"}])
+
+
 def main():
     with sync_playwright() as p:
         browser = p.chromium.launch(headless=True, args=["--no-sandbox"])
         for name, w, h in VIEWPORTS:
             ctx = browser.new_context(viewport={"width": w, "height": h},
                                       is_mobile=w < 600, has_touch=w < 600)
+            apply_cookies(ctx)
             page = ctx.new_page()
             attach(page, name)
             for path, label in TABS:
@@ -112,6 +124,7 @@ def main():
         # ---------- 交互流程（390×844） ----------
         ctx = browser.new_context(viewport={"width": 390, "height": 844},
                                   is_mobile=True, has_touch=True)
+        apply_cookies(ctx)
         page = ctx.new_page()
         attach(page, "flow")
         vp = "flow"

@@ -22,8 +22,12 @@ PYTHONPATH=backend \
 QUANTLAB_PUBLIC_DEPLOY=1 \
 QUANTLAB_DATA_PROVIDER=ths_public \
 QUANTLAB_SYNC_ENABLED=1 \
+QUANTLAB_BOOTSTRAP_ENABLED=0 \
 python -m uvicorn app.main:app --host 0.0.0.0 --port 3000
 ```
+
+线上端口固定写为 `3000`，关闭启动期 bootstrap 让服务在发布平台的快速就绪探测内完成启动，
+避免被误判为其它监听端口；行情由 `ThsPublicProvider` 实时提供，收盘后仍由定时任务同步。
 
 | 变量 | 作用 |
 | --- | --- |

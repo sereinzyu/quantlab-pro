@@ -1,8 +1,17 @@
 # 手机端真实浏览器测试报告（第三阶段）
 
 测试工具：**Playwright + Chromium**（真实渲染与触屏事件，非 CSS 推断）。
-脚本：`scripts/mobile_browser_test.py`，可用 `QUANTLAB_BASE_URL` 指向线上地址。
-逐项结果：`docs/mobile-test-results.json`。
+脚本：`scripts/mobile_browser_test.py`，可用 `QUANTLAB_BASE_URL` 指向线上地址；
+线上地址需同时设置 `QUANTLAB_RSC_COOKIE` 注入发布平台的 `__wb_rsc` cookie。
+逐项结果：`docs/mobile-test-results.json`（`base` 字段记录本轮实际测试地址）。
+
+线上公网复验命令：
+
+```bash
+QUANTLAB_BASE_URL=https://aeb70d2ce32eb7dc2.app.workbuddy.host \
+QUANTLAB_RSC_COOKIE=<sharecode 首访下发的 __wb_rsc> \
+python3 scripts/mobile_browser_test.py
+```
 
 ## 测试视口
 
@@ -37,11 +46,19 @@
 
 ## 最终实测结果
 
+本地服务与线上公网地址各跑一轮完整断言，结果一致：
+
 ```
 TOTAL=198 PASSED=198 FAILED=0 CONSOLE_ERRORS=0
+线上公网：https://aeb70d2ce32eb7dc2.app.workbuddy.host（198/198，0 console error）
 后端：64 passed, 1 skipped（腾讯 WAF 偶发 501 的真实网络结果）
 前端：vue-tsc --noEmit / vite build / vitest 3 passed
 ```
+
+线上服务端到端复验（带 sharecode cookie）首页与 13 个接口全部 HTTP 200：
+`/`、`/api/health`、`/api/data/manifest`、`/api/market/status`、`/api/market/breadth`、
+`/api/market/rankings`、`/api/market/sectors`、`/api/market/universe`、`/api/market/quotes`、
+`/api/stocks/600519/detail`、`/api/stocks/600519/minute`、`/api/stocks/600519/kline`、`/docs`。
 
 ## 截图
 

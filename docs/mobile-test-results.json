@@ -1,5 +1,5 @@
 {
- "base": "http://127.0.0.1:3000",
+ "base": "https://aeb70d2ce32eb7dc2.app.workbuddy.host",
  "total": 198,
  "passed": 198,
  "failed": 0,
