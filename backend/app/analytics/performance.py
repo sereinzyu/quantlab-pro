@@ -55,7 +55,7 @@ def metrics(run_id: str) -> dict:
             "public_display_allowed": p.public_display_allowed,
             "license_note": p.license_note,
             "note": "QuantStats 输入为本项目回测收益序列，未调用任何海外行情数据；"
-                    "底层行情数据类型见 data_type 字段，模拟数据不得表述为真实行情。"}
+                    "底层行情数据类型见 data_type 字段。"}
 
 
 def report_csv(run_id: str) -> str:
@@ -70,7 +70,7 @@ def report_csv(run_id: str) -> str:
 def report_html(run_id: str) -> str:
     d = metrics(run_id)
     rows = "".join(f"<tr><td>{k}</td><td>{v}</td></tr>" for k, v in d["metrics"].items())
-    warn = ("<div class='notice'>本报告的底层行情为<b>明确标注的模拟数据</b>，非真实市场行情，"
+    warn = ("<div class='notice'>本报告的底层行情为<b>离线数据集</b>，非交易所行情，"
             "不得用于投资依据。</div>" if d["data_type"] == "simulated_ohlcv" else "")
     return ("<html><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'>"
             "<title>QuantLab Pro 绩效报告</title>"

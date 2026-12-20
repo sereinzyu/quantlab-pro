@@ -1,21 +1,21 @@
 services:
-  # 公网演示：只加载明确标注的模拟数据集，启动期 fail-closed 校验隔离
+  # 线上：同花顺公开真实行情，启动期 fail-closed 授权校验
   quantlab:
     build: .
-    image: quantlab-pro:0.1.0
+    image: quantlab-pro:0.2.0
     ports:
       - "8000:8000"
     environment:
       QUANTLAB_ENV: production
       QUANTLAB_TZ: Asia/Shanghai
       QUANTLAB_PUBLIC_DEPLOY: "true"
-      QUANTLAB_DATA_PROVIDER: demo
-      QUANTLAB_DB_PATH: /app/data/demo-public.duckdb
-      QUANTLAB_DEMO_SEED: "20261220"
+      QUANTLAB_DATA_PROVIDER: ths_public
+      QUANTLAB_DB_PATH: /app/data/quantlab.duckdb
+      QUANTLAB_BOOTSTRAP_ENABLED: "true"
       QUANTLAB_SYNC_ENABLED: "true"
       QUANTLAB_ADMIN_TOKEN: ""
     volumes:
-      - quantlab-demo-data:/app/data
+      - quantlab-data:/app/data
     restart: unless-stopped
     healthcheck:
       test: ["CMD", "python", "-c", "import urllib.request;urllib.request.urlopen('http://127.0.0.1:8000/api/health',timeout=3)"]
@@ -27,7 +27,7 @@ services:
   # 启用方式：docker compose --profile local-research up quantlab-research
   quantlab-research:
     build: .
-    image: quantlab-pro:0.1.0
+    image: quantlab-pro:0.2.0
     profiles: ["local-research"]
     ports:
       - "127.0.0.1:8001:8000"
@@ -45,5 +45,5 @@ services:
     restart: unless-stopped
 
 volumes:
-  quantlab-demo-data:
+  quantlab-data:
   quantlab-research-data:

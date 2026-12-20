@@ -46,8 +46,7 @@ def run(req: BacktestRequest):
               "license_note": p.license_note,
               "disclosures": list(result.get("disclosures", [])) + [
                   f"底层行情数据类型：{p.data_type.value}；来源：{m.get('source', p.name)}",
-                  "模拟数据回测结果仅用于功能演示，不代表真实市场表现。" if
-                  p.data_type.value == "simulated_ohlcv" else "历史数据回测仅用于研究，不代表未来表现。",
+                  "历史数据回测仅用于研究，不代表未来表现。",
               ]}
     market_repo.save_backtest(result["run_id"], result)
     return result

@@ -11,7 +11,7 @@ from slowapi import Limiter, _rate_limit_exceeded_handler
 from slowapi.errors import RateLimitExceeded
 from slowapi.util import get_remote_address
 
-from app.api import market, system, indicators, backtest, analytics, sentiment
+from app.api import market, system, indicators, backtest, analytics, sentiment, mobile
 from app.core.config import settings
 from app.core.errors import install_error_handlers
 from app.database import connection
@@ -34,7 +34,7 @@ async def lifespan(app: FastAPI):
     if violation:
         raise RuntimeError(violation)
     connection.get_conn()
-    boot = ingestion.bootstrap_active_provider()
+    boot = ingestion.bootstrap_active_provider() if settings.bootstrap_enabled else {"bars_written": 0}
     jobs.start_scheduler()
     log.info("QuantLab Pro started provider=%s data_type=%s public_display_allowed=%s bootstrap_bars=%s",
              p.name, p.data_type.value, p.public_display_allowed, boot["bars_written"])
@@ -43,8 +43,8 @@ async def lifespan(app: FastAPI):
     connection.close_conn()
 
 
-app = FastAPI(title="QuantLab Pro", version="0.1.0",
-              description="A 股量化研究平台（个人研究与求职展示作品，非实盘交易系统）",
+app = FastAPI(title="QuantLab Pro", version="0.2.0",
+              description="QuantLab Pro · A 股行情与量化研究平台（同花顺公开行情接口）",
               lifespan=lifespan)
 app.state.limiter = limiter
 app.add_exception_handler(RateLimitExceeded, _rate_limit_exceeded_handler)
@@ -55,6 +55,7 @@ app.include_router(indicators.router)
 app.include_router(backtest.router)
 app.include_router(analytics.router)
 app.include_router(sentiment.router)
+app.include_router(mobile.router)
 
 
 @app.get("/api/ping")

@@ -27,26 +27,28 @@ def _index_codes() -> list[str]:
 
 @router.get("/market/indices", response_model=EnvelopeOut)
 def market_indices():
-    """指数快照。模拟数据集标注 synthetic_demo，不声称实时。"""
+    """四大指数快照（腾讯财经公开报价）。"""
     return _envelope(get_provider().fetch_quotes(_index_codes()))
 
 
 @router.get("/market/overview", response_model=EnvelopeOut)
 def market_overview():
-    """市场总览：只返回真实可取的数据，不可用的统计项明确标注。"""
-    env = get_provider().fetch_quotes(_index_codes())
-    unavailable = {
-        "market_amount": "数据源未提供全市场成交额合计，不可用",
-        "advancers_decliners_unchanged": "无全市场逐股数据，不可用",
-        "industry_ranking": "数据源未提供行业板块数据，不可用",
-        "industry_heatmap": "数据源未提供行业板块数据，不可用",
-        "limit_up_down_stats": "无全市场涨跌停统计，不可用",
-        "market_breadth": "无全市场逐股数据，不可用",
-    }
+    """市场总览：指数、涨跌家数、行业板块均取真实行情，未覆盖项明确标注。"""
+    p = get_provider()
+    env = p.fetch_quotes(_index_codes())
     out = _envelope(env)
-    out.data = {"indices": [q.__dict__ for q in (env.data or [])],
-               "unavailable_metrics": unavailable,
-               "note": "不可用项不做推断、不填充虚假统计；研究标的池非全市场股票列表。"}
+    data: dict = {"indices": [q.__dict__ for q in (env.data or [])],
+                  "note": "行情来自同花顺公开行情接口与腾讯财经公开报价。"}
+    if hasattr(p, "market_breadth"):
+        data["market_breadth"] = p.market_breadth()
+    if hasattr(p, "sectors"):
+        data["industry_ranking"] = p.sectors("industry", 6)
+    data["unavailable_metrics"] = {
+        "market_amount": "数据源未提供全市场成交额合计",
+        "industry_heatmap": "未提供全板块热力图数据",
+        "limit_up_down_stats": "无全市场涨跌停统计",
+    }
+    out.data = data
     return out
 
 

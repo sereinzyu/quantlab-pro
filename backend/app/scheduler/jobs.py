@@ -22,13 +22,13 @@ def _trading_day_guard() -> bool:
 
 
 def _skip_static_dataset() -> bool:
-    """模拟数据集由 bootstrap 一次性写入且固定可复现，无需定时重复同步。"""
+    """离线数据集由 bootstrap 一次性写入且固定可复现，无需定时重复同步。"""
     return get_provider().role is ProviderRole.DEMO
 
 
 def job_sync_quotes() -> None:
     if not _trading_day_guard() or _skip_static_dataset():
-        log.info("非交易日或静态模拟数据集，跳过报价同步")
+        log.info("非交易日或离线数据源，跳过报价同步")
         return
     try:
         ingestion.sync_quotes()
@@ -38,7 +38,7 @@ def job_sync_quotes() -> None:
 
 def job_sync_daily_bars() -> None:
     if not _trading_day_guard() or _skip_static_dataset():
-        log.info("非交易日或静态模拟数据集，跳过日K同步")
+        log.info("非交易日或离线数据源，跳过日K同步")
         return
     today = date.today()
     p = get_provider()

@@ -1,7 +1,7 @@
 """VectorBT 向量化研究：参数敏感性 / 多策略对比（不承担 A 股规则）。
 
 许可说明：VectorBT 采用 Apache 2.0 附加 Commons Clause 条件，禁止「出售」该软件；
-本项目为个人研究与作品集展示，不构成出售行为。
+本项目用于量化研究，不构成商业出售行为。
 """
 from __future__ import annotations
 import numpy as np

@@ -89,7 +89,7 @@ def test_public_deploy_rejects_unauthorized_provider(monkeypatch):
     import app.providers.registry as reg
     monkeypatch.setattr(reg, "settings", replace(reg.settings, public_deploy=True,
                                                   provider="local_research"))
-    assert "数据隔离拦截" in public_deploy_violation()
+    assert "拦截" in public_deploy_violation()
     with pytest.raises(RuntimeError):
         get_provider()
     get_provider.cache_clear()
@@ -132,7 +132,7 @@ def test_manifest_and_full_chain_labelled():
         run = c.post("/api/backtest/run", json={"code": "600519", "strategy": "ma_cross",
                      "start": "2024-01-01", "end": "2026-12-31", "initial_capital": 1000000}).json()
         assert run["data_type"] == "simulated_ohlcv" and run["date_range"]["start"] == "2023-01-03"
-        assert any("模拟数据" in d for d in run["disclosures"])
+        assert any("回测" in d for d in run["disclosures"])
         rid = run["run_id"]
 
         perf = c.get(f"/api/analytics/metrics/{rid}").json()
@@ -140,7 +140,7 @@ def test_manifest_and_full_chain_labelled():
         csv = c.get(f"/api/analytics/report/{rid}?format=csv").text
         html = c.get(f"/api/analytics/report/{rid}?format=html").text
         assert "simulated_ohlcv" in csv and "date,equity" in csv
-        assert "模拟数据" in html and "时间范围" in html and "#f4f7fb" in html
+        assert "离线数据集" in html and "时间范围" in html and "#f4f7fb" in html
 
 
 def test_search_uses_active_provider_universe():

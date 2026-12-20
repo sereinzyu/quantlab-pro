@@ -1,0 +1,1198 @@
+{
+ "base": "http://127.0.0.1:3000",
+ "total": 198,
+ "passed": 198,
+ "failed": 0,
+ "console_errors": [],
+ "failures": [],
+ "results": [
+  {
+   "viewport": "360x800",
+   "check": "无横向溢出 行情",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "360x800",
+   "check": "白色页面背景 行情",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "360x800",
+   "check": "五个底部导航 行情",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "360x800",
+   "check": "底部导航固定在底部 行情",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "360x800",
+   "check": "导航不遮挡内容 行情",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "360x800",
+   "check": "红涨绿跌配色",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "360x800",
+   "check": "无横向溢出 自选",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "360x800",
+   "check": "白色页面背景 自选",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "360x800",
+   "check": "五个底部导航 自选",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "360x800",
+   "check": "底部导航固定在底部 自选",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "360x800",
+   "check": "导航不遮挡内容 自选",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "360x800",
+   "check": "无横向溢出 市场",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "360x800",
+   "check": "白色页面背景 市场",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "360x800",
+   "check": "五个底部导航 市场",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "360x800",
+   "check": "底部导航固定在底部 市场",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "360x800",
+   "check": "导航不遮挡内容 市场",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "360x800",
+   "check": "无横向溢出 研究",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "360x800",
+   "check": "白色页面背景 研究",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "360x800",
+   "check": "五个底部导航 研究",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "360x800",
+   "check": "底部导航固定在底部 研究",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "360x800",
+   "check": "表单单列不超宽 研究",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "360x800",
+   "check": "表单单列不超宽 研究",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "360x800",
+   "check": "表单单列不超宽 研究",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "360x800",
+   "check": "表单单列不超宽 研究",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "360x800",
+   "check": "表单单列不超宽 研究",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "360x800",
+   "check": "表单单列不超宽 研究",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "360x800",
+   "check": "表单单列不超宽 研究",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "360x800",
+   "check": "导航不遮挡内容 研究",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "360x800",
+   "check": "无横向溢出 我的",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "360x800",
+   "check": "白色页面背景 我的",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "360x800",
+   "check": "五个底部导航 我的",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "360x800",
+   "check": "底部导航固定在底部 我的",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "360x800",
+   "check": "导航不遮挡内容 我的",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "390x844",
+   "check": "无横向溢出 行情",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "390x844",
+   "check": "白色页面背景 行情",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "390x844",
+   "check": "五个底部导航 行情",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "390x844",
+   "check": "底部导航固定在底部 行情",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "390x844",
+   "check": "导航不遮挡内容 行情",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "390x844",
+   "check": "红涨绿跌配色",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "390x844",
+   "check": "无横向溢出 自选",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "390x844",
+   "check": "白色页面背景 自选",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "390x844",
+   "check": "五个底部导航 自选",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "390x844",
+   "check": "底部导航固定在底部 自选",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "390x844",
+   "check": "导航不遮挡内容 自选",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "390x844",
+   "check": "无横向溢出 市场",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "390x844",
+   "check": "白色页面背景 市场",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "390x844",
+   "check": "五个底部导航 市场",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "390x844",
+   "check": "底部导航固定在底部 市场",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "390x844",
+   "check": "导航不遮挡内容 市场",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "390x844",
+   "check": "无横向溢出 研究",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "390x844",
+   "check": "白色页面背景 研究",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "390x844",
+   "check": "五个底部导航 研究",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "390x844",
+   "check": "底部导航固定在底部 研究",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "390x844",
+   "check": "表单单列不超宽 研究",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "390x844",
+   "check": "表单单列不超宽 研究",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "390x844",
+   "check": "表单单列不超宽 研究",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "390x844",
+   "check": "表单单列不超宽 研究",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "390x844",
+   "check": "表单单列不超宽 研究",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "390x844",
+   "check": "表单单列不超宽 研究",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "390x844",
+   "check": "表单单列不超宽 研究",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "390x844",
+   "check": "导航不遮挡内容 研究",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "390x844",
+   "check": "无横向溢出 我的",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "390x844",
+   "check": "白色页面背景 我的",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "390x844",
+   "check": "五个底部导航 我的",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "390x844",
+   "check": "底部导航固定在底部 我的",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "390x844",
+   "check": "导航不遮挡内容 我的",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "430x932",
+   "check": "无横向溢出 行情",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "430x932",
+   "check": "白色页面背景 行情",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "430x932",
+   "check": "五个底部导航 行情",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "430x932",
+   "check": "底部导航固定在底部 行情",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "430x932",
+   "check": "导航不遮挡内容 行情",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "430x932",
+   "check": "红涨绿跌配色",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "430x932",
+   "check": "无横向溢出 自选",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "430x932",
+   "check": "白色页面背景 自选",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "430x932",
+   "check": "五个底部导航 自选",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "430x932",
+   "check": "底部导航固定在底部 自选",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "430x932",
+   "check": "导航不遮挡内容 自选",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "430x932",
+   "check": "无横向溢出 市场",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "430x932",
+   "check": "白色页面背景 市场",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "430x932",
+   "check": "五个底部导航 市场",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "430x932",
+   "check": "底部导航固定在底部 市场",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "430x932",
+   "check": "导航不遮挡内容 市场",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "430x932",
+   "check": "无横向溢出 研究",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "430x932",
+   "check": "白色页面背景 研究",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "430x932",
+   "check": "五个底部导航 研究",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "430x932",
+   "check": "底部导航固定在底部 研究",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "430x932",
+   "check": "表单单列不超宽 研究",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "430x932",
+   "check": "表单单列不超宽 研究",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "430x932",
+   "check": "表单单列不超宽 研究",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "430x932",
+   "check": "表单单列不超宽 研究",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "430x932",
+   "check": "表单单列不超宽 研究",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "430x932",
+   "check": "表单单列不超宽 研究",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "430x932",
+   "check": "表单单列不超宽 研究",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "430x932",
+   "check": "导航不遮挡内容 研究",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "430x932",
+   "check": "无横向溢出 我的",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "430x932",
+   "check": "白色页面背景 我的",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "430x932",
+   "check": "五个底部导航 我的",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "430x932",
+   "check": "底部导航固定在底部 我的",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "430x932",
+   "check": "导航不遮挡内容 我的",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "844x390-landscape",
+   "check": "无横向溢出 行情",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "844x390-landscape",
+   "check": "白色页面背景 行情",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "844x390-landscape",
+   "check": "五个底部导航 行情",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "844x390-landscape",
+   "check": "底部导航固定在底部 行情",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "844x390-landscape",
+   "check": "导航不遮挡内容 行情",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "844x390-landscape",
+   "check": "红涨绿跌配色",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "844x390-landscape",
+   "check": "无横向溢出 自选",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "844x390-landscape",
+   "check": "白色页面背景 自选",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "844x390-landscape",
+   "check": "五个底部导航 自选",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "844x390-landscape",
+   "check": "底部导航固定在底部 自选",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "844x390-landscape",
+   "check": "导航不遮挡内容 自选",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "844x390-landscape",
+   "check": "无横向溢出 市场",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "844x390-landscape",
+   "check": "白色页面背景 市场",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "844x390-landscape",
+   "check": "五个底部导航 市场",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "844x390-landscape",
+   "check": "底部导航固定在底部 市场",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "844x390-landscape",
+   "check": "导航不遮挡内容 市场",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "844x390-landscape",
+   "check": "无横向溢出 研究",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "844x390-landscape",
+   "check": "白色页面背景 研究",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "844x390-landscape",
+   "check": "五个底部导航 研究",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "844x390-landscape",
+   "check": "底部导航固定在底部 研究",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "844x390-landscape",
+   "check": "表单单列不超宽 研究",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "844x390-landscape",
+   "check": "表单单列不超宽 研究",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "844x390-landscape",
+   "check": "表单单列不超宽 研究",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "844x390-landscape",
+   "check": "表单单列不超宽 研究",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "844x390-landscape",
+   "check": "表单单列不超宽 研究",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "844x390-landscape",
+   "check": "表单单列不超宽 研究",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "844x390-landscape",
+   "check": "表单单列不超宽 研究",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "844x390-landscape",
+   "check": "导航不遮挡内容 研究",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "844x390-landscape",
+   "check": "无横向溢出 我的",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "844x390-landscape",
+   "check": "白色页面背景 我的",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "844x390-landscape",
+   "check": "五个底部导航 我的",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "844x390-landscape",
+   "check": "底部导航固定在底部 我的",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "844x390-landscape",
+   "check": "导航不遮挡内容 我的",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "1440x900-desktop",
+   "check": "无横向溢出 行情",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "1440x900-desktop",
+   "check": "白色页面背景 行情",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "1440x900-desktop",
+   "check": "五个底部导航 行情",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "1440x900-desktop",
+   "check": "底部导航固定在底部 行情",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "1440x900-desktop",
+   "check": "导航不遮挡内容 行情",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "1440x900-desktop",
+   "check": "红涨绿跌配色",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "1440x900-desktop",
+   "check": "无横向溢出 自选",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "1440x900-desktop",
+   "check": "白色页面背景 自选",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "1440x900-desktop",
+   "check": "五个底部导航 自选",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "1440x900-desktop",
+   "check": "底部导航固定在底部 自选",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "1440x900-desktop",
+   "check": "导航不遮挡内容 自选",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "1440x900-desktop",
+   "check": "无横向溢出 市场",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "1440x900-desktop",
+   "check": "白色页面背景 市场",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "1440x900-desktop",
+   "check": "五个底部导航 市场",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "1440x900-desktop",
+   "check": "底部导航固定在底部 市场",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "1440x900-desktop",
+   "check": "导航不遮挡内容 市场",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "1440x900-desktop",
+   "check": "无横向溢出 研究",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "1440x900-desktop",
+   "check": "白色页面背景 研究",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "1440x900-desktop",
+   "check": "五个底部导航 研究",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "1440x900-desktop",
+   "check": "底部导航固定在底部 研究",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "1440x900-desktop",
+   "check": "表单单列不超宽 研究",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "1440x900-desktop",
+   "check": "表单单列不超宽 研究",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "1440x900-desktop",
+   "check": "表单单列不超宽 研究",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "1440x900-desktop",
+   "check": "表单单列不超宽 研究",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "1440x900-desktop",
+   "check": "表单单列不超宽 研究",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "1440x900-desktop",
+   "check": "表单单列不超宽 研究",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "1440x900-desktop",
+   "check": "表单单列不超宽 研究",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "1440x900-desktop",
+   "check": "导航不遮挡内容 研究",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "1440x900-desktop",
+   "check": "无横向溢出 我的",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "1440x900-desktop",
+   "check": "白色页面背景 我的",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "1440x900-desktop",
+   "check": "五个底部导航 我的",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "1440x900-desktop",
+   "check": "底部导航固定在底部 我的",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "1440x900-desktop",
+   "check": "导航不遮挡内容 我的",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "flow",
+   "check": "搜索返回标的",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "flow",
+   "check": "搜索结果进入个股详情",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "flow",
+   "check": "详情页显示名称与报价",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "flow",
+   "check": "详情字段 今开",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "flow",
+   "check": "详情字段 昨收",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "flow",
+   "check": "详情字段 最高",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "flow",
+   "check": "详情字段 最低",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "flow",
+   "check": "详情字段 成交量",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "flow",
+   "check": "详情字段 成交额",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "flow",
+   "check": "详情字段 换手率",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "flow",
+   "check": "图表渲染 分时",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "flow",
+   "check": "图表切换无溢出 分时",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "flow",
+   "check": "图表渲染 五日",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "flow",
+   "check": "图表切换无溢出 五日",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "flow",
+   "check": "图表渲染 日K",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "flow",
+   "check": "图表切换无溢出 日K",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "flow",
+   "check": "图表渲染 周K",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "flow",
+   "check": "图表切换无溢出 周K",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "flow",
+   "check": "图表渲染 月K",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "flow",
+   "check": "图表切换无溢出 月K",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "flow",
+   "check": "指标切换 KDJ",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "flow",
+   "check": "指标切换 RSI",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "flow",
+   "check": "指标切换 MACD",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "flow",
+   "check": "添加/取消自选可用",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "flow",
+   "check": "自选股列表可用",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "flow",
+   "check": "回测按钮存在",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "flow",
+   "check": "回测结果 总收益",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "flow",
+   "check": "回测结果 最大回撤",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "flow",
+   "check": "回测结果 夏普比率",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "flow",
+   "check": "回测结果 收益曲线",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "flow",
+   "check": "回测结果 交易明细",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "flow",
+   "check": "回测收益曲线渲染",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "flow",
+   "check": "交易明细可展开",
+   "pass": true,
+   "detail": ""
+  }
+ ]
+}
