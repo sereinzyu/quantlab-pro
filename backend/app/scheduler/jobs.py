@@ -7,6 +7,8 @@ from apscheduler.schedulers.background import BackgroundScheduler
 from apscheduler.triggers.cron import CronTrigger
 
 from app.core.config import settings
+from app.providers.base import ProviderRole
+from app.providers.registry import get_provider
 from app.providers.validation import is_trading_day
 from app.services import ingestion
 
@@ -19,9 +21,14 @@ def _trading_day_guard() -> bool:
     return is_trading_day(date.today())
 
 
+def _skip_static_dataset() -> bool:
+    """模拟数据集由 bootstrap 一次性写入且固定可复现，无需定时重复同步。"""
+    return get_provider().role is ProviderRole.DEMO
+
+
 def job_sync_quotes() -> None:
-    if not _trading_day_guard():
-        log.info("非交易日，跳过报价同步")
+    if not _trading_day_guard() or _skip_static_dataset():
+        log.info("非交易日或静态模拟数据集，跳过报价同步")
         return
     try:
         ingestion.sync_quotes()
@@ -30,12 +37,15 @@ def job_sync_quotes() -> None:
 
 
 def job_sync_daily_bars() -> None:
-    if not _trading_day_guard():
-        log.info("非交易日，跳过日K同步")
+    if not _trading_day_guard() or _skip_static_dataset():
+        log.info("非交易日或静态模拟数据集，跳过日K同步")
         return
     today = date.today()
-    start = (today - timedelta(days=400)).isoformat()
-    for c in ["600519", "000858", "300750", "601318"]:
+    p = get_provider()
+    start = p.date_range[0] or (today - timedelta(days=400)).isoformat()
+    idx = set(p.index_codes())
+    codes = [c for c in p.universe() if len(c) == 6 and c not in idx][:4]
+    for c in codes:
         try:
             ingestion.sync_daily_bars(c, start, today.isoformat())
         except Exception as e:  # noqa: BLE001

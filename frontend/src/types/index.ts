@@ -7,6 +7,21 @@ export interface Quote {
 export interface Envelope<T = any> {
   ok: boolean; status: string; source: string; updated_at: string
   license_note: string; warnings: string[]; reason: string | null; data: T
+  data_type?: string; date_range?: { start: string; end: string }
+  public_display_allowed?: boolean
+}
+export interface DataManifest {
+  environment: string; public_deploy: boolean; active_provider: string
+  active_manifest: {
+    name: string; role: string; data_type: string; source: string
+    date_range: { start: string; end: string }
+    public_display_allowed: boolean; license_note: string
+    capabilities: Record<string, boolean>; universe_size: number
+    updated_at?: string; generated_at?: string; seed?: number
+  }
+  providers: any[]
+  isolation: { rule: string; public_db: string; local_research_db: string; secrets: string }
+  coverage?: any
 }
 export interface Bar {
   code: string; trade_date: string; open: number; close: number; high: number

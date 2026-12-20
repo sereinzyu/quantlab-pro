@@ -71,7 +71,7 @@ def test_overview_declares_unavailable(client):
     assert r.status_code == 200
     d = r.json()
     assert "unavailable_metrics" in (d.get("data") or {})
-    assert d["status"] in ("delayed", "unavailable", "historical", "realtime")
+    assert d["status"] in ("delayed", "unavailable", "historical", "realtime", "synthetic_demo")
 
 
 def test_data_status_shape(client):

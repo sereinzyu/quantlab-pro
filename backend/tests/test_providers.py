@@ -102,7 +102,7 @@ def test_trading_day_weekend_only():
 def test_demo_is_always_labelled():
     env = DemoProvider().fetch_daily_bars("600519", "2026-01-01", "2026-02-01")
     assert env.status is DataStatus.SYNTHETIC_DEMO
-    assert "非真实行情" in env.warnings
+    assert any("非真实行情" in w for w in env.warnings)
 
 
 def test_registry():

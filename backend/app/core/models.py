@@ -14,6 +14,15 @@ class DataStatus(str, Enum):
     UNAVAILABLE = "unavailable"
 
 
+class DataType(str, Enum):
+    """数据类型标注：禁止把模拟数据冒充真实行情。"""
+    REAL_MARKET = "real_market_quotes"
+    OPEN_BENCHMARK = "open_benchmark_dataset"
+    SIMULATED_OHLCV = "simulated_ohlcv"
+    LOCAL_RESEARCH_SNAPSHOT = "local_research_snapshot"
+    NONE = "none"
+
+
 @dataclass
 class Quote:
     code: str            # 6 位代码，如 600519
@@ -58,6 +67,10 @@ class DataEnvelope:
     warnings: list[str] = field(default_factory=list)
     reason: str | None = None
     license_note: str = ""
+    #: Phase 2 数据治理标注
+    data_type: DataType = DataType.NONE
+    date_range: dict[str, str] = field(default_factory=lambda: {"start": "", "end": ""})
+    public_display_allowed: bool = False
 
     @property
     def ok(self) -> bool:

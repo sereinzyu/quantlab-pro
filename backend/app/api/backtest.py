@@ -5,6 +5,7 @@ from pydantic import BaseModel, Field
 
 from app.backtesting.engine import run_backtest
 from app.backtesting.vectorbt_research import parameter_sensitivity
+from app.providers.registry import get_provider
 from app.repositories import market_repo
 
 router = APIRouter(prefix="/api/backtest", tags=["backtest"])
@@ -36,6 +37,18 @@ def run(req: BacktestRequest):
                               req.initial_capital, req.fee_rate, req.tax_rate, req.slippage)
     except ValueError as e:
         raise HTTPException(status_code=400, detail=str(e)) from e
+    p = get_provider()
+    m = p.manifest()
+    result = {**result,
+              "source": m.get("source", p.name), "data_type": p.data_type.value,
+              "date_range": m.get("date_range", {}), "updated_at": m.get("updated_at", ""),
+              "public_display_allowed": p.public_display_allowed,
+              "license_note": p.license_note,
+              "disclosures": list(result.get("disclosures", [])) + [
+                  f"底层行情数据类型：{p.data_type.value}；来源：{m.get('source', p.name)}",
+                  "模拟数据回测结果仅用于功能演示，不代表真实市场表现。" if
+                  p.data_type.value == "simulated_ohlcv" else "历史数据回测仅用于研究，不代表未来表现。",
+              ]}
     market_repo.save_backtest(result["run_id"], result)
     return result
 

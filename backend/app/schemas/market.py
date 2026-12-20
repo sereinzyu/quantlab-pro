@@ -33,6 +33,10 @@ class EnvelopeOut(BaseModel):
     warnings: list[str] = []
     reason: str | None = None
     data: object = None
+    #: Phase 2 数据治理标注：类型、覆盖时间范围、是否允许公开展示
+    data_type: str = "none"
+    date_range: dict[str, str] = {"start": "", "end": ""}
+    public_display_allowed: bool = False
 
 
 class BarOut(BaseModel):

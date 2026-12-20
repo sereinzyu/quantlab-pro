@@ -14,8 +14,8 @@ from datetime import datetime, timezone
 import httpx
 from tenacity import retry, stop_after_attempt, wait_exponential, retry_if_exception_type
 
-from app.core.models import (DailyBar, DataEnvelope, DataStatus, ProviderHealth, Quote)
-from app.providers.base import MarketDataProvider
+from app.core.models import (DailyBar, DataEnvelope, DataStatus, DataType, ProviderHealth, Quote)
+from app.providers.base import MarketDataProvider, ProviderRole
 from app.providers.validation import (exchange_of, market_code, normalize_code,
                                       validate_bars, validate_quote)
 
@@ -44,6 +44,9 @@ def _f(v: str) -> float | None:
 
 class TencentProvider(MarketDataProvider):
     name = "tencent"
+    role = ProviderRole.LOCAL_RESEARCH
+    data_type = DataType.LOCAL_RESEARCH_SNAPSHOT
+    public_display_allowed = False
     license_note = LICENSE_NOTE
     capabilities = {
         "index_quotes": True, "stock_quotes": True, "daily_bars": True,
@@ -54,6 +57,12 @@ class TencentProvider(MarketDataProvider):
 
     def __init__(self, timeout: float = 10.0):
         self.timeout = timeout
+
+    def universe(self) -> dict[str, str]:
+        return {c: n for c, n in RESEARCH_UNIVERSE.items() if len(c) == 6}
+
+    def index_codes(self) -> list[str]:
+        return list(INDEX_CODES)
 
     @retry(stop=stop_after_attempt(6), wait=wait_exponential(multiplier=0.5, max=2),
            retry=retry_if_exception_type(httpx.HTTPError), reraise=True)

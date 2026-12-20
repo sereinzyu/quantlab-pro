@@ -10,5 +10,5 @@ defineProps<{ loading?: boolean; error?: string; empty?: boolean; emptyText?: st
 <style scoped>
 .state { padding: 28px; text-align: center; color: var(--muted); background: var(--panel);
   border: 1px dashed var(--line); border-radius: 8px; }
-.state.bad { color: #ffb4b4; border-color: #6b2b32; }
+.state.bad { color: var(--up); background: var(--up-soft); border-color: #f0b8b8; }
 </style>

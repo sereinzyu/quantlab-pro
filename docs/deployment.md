@@ -23,7 +23,8 @@
 | 后台定时任务 | APScheduler 进程内运行（Asia/Shanghai 收盘后），需服务常驻 |
 | HTTPS | 由发布平台提供 |
 | 休眠限制 / 免费额度 | 由发布平台决定，未购买任何付费资源 |
-| 公开展示行情数据 | 未取得书面再分发授权，页面已标注来源与授权状态，详见 `data-sources.md` |
+| 公开展示行情数据 | 未取得书面再分发授权；公网演示改用明确标注的模拟 OHLCV，详见 `data-sources.md` |
+| 公网/本地数据隔离 | `QUANTLAB_PUBLIC_DEPLOY=1` 启动期 fail-closed 校验，仅加载 `public_display_allowed=True` 的 provider |
 
 ## 环境变量
 
@@ -56,3 +57,37 @@
 | K线图 | Chromium 真实渲染，476 个交易日，含成交量与均线，无空白/报错 |
 
 未购买任何付费服务，未开通付费资源。持久化与后台任务常驻能力取决于托管平台，已在部署前检查中披露。
+
+## 第二阶段部署模式（公网 / 本地隔离）
+
+公网演示启动命令（本阶段实际使用）：
+
+```bash
+PYTHONPATH=backend \
+QUANTLAB_PUBLIC_DEPLOY=1 \
+QUANTLAB_DATA_PROVIDER=demo \
+QUANTLAB_SYNC_ENABLED=1 \
+python -m uvicorn app.main:app --host 0.0.0.0 --port 3000
+```
+
+| 变量 | 作用 |
+| --- | --- |
+| `QUANTLAB_PUBLIC_DEPLOY` | 开启公网演示模式：启动期 fail-closed 校验，拒绝未获公开展示授权的 provider |
+| `QUANTLAB_DATA_PROVIDER` | `demo`（公网唯一默认）/ `local_research`（仅本地）/ `historical_dataset`（需授权开关） |
+| `QUANTLAB_DEMO_SEED` | 模拟数据随机种子，默认 `20261220`，保证可复现 |
+| `QUANTLAB_ALLOW_LOCAL_RESEARCH` | 默认关闭；开启后才允许本地研究数据集/快照加载，公网模式无效 |
+| `QUANTLAB_SYNC_ENABLED` | 定时同步开关；demo 模式启动期用固定种子数据做 bootstrap |
+
+数据库：`data/demo-public.duckdb` 只含模拟数据；`data/research-local.duckdb` 为本地研究真实行情，
+被 `.gitignore` 排除，不随公网镜像发布。公网部署不设置任何第三方接口密钥或管理令牌。
+
+### 第二阶段实测（2026-12-20）
+
+- 启动期 bootstrap：12 标的 / 12408 行日 K / 12 条报价，`simulated_ohlcv`、`public_display_allowed=true`。
+- `GET /api/data/manifest` 返回 provider 清单、授权状态、覆盖范围与隔离规则。
+- 并发压测：12 线程 × 120 次 `/api/data/manifest` 全部 200（修复了 DuckDB 单连接跨线程串扰导致的偶发 500，
+  改为「单数据库实例 + 线程局部连接 + 事务锁」，见 `backend/app/database/connection.py`）。
+- 后端 `pytest` 全量通过；前端 `vue-tsc` / `vite build` / `vitest` 通过。
+- Playwright 真实浏览器测试覆盖 7 个要求视口 + 手机横竖屏 + 交互流程，报告见 `responsive-test.md`。
+- 凭据检查：仓库、`.env.example`、Docker/Compose、CI 与部署环境均无明文令牌；
+  `.token` / `askpass.sh` 仅存在于沙箱外的工作目录，不在仓库内。

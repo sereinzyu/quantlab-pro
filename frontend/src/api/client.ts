@@ -1,5 +1,5 @@
 import axios from 'axios'
-import type { Envelope, Bar, SearchResult } from '../types'
+import type { Envelope, Bar, SearchResult, DataManifest } from '../types'
 
 const http = axios.create({ baseURL: '/', timeout: 15000 })
 
@@ -15,10 +15,12 @@ export const api = {
     http.get<{ ok: boolean; count: number; data: Bar[]; source: string }>(`/api/stocks/${code}/bars`,
       { params: { start, end, adjust } }).then(r => r.data),
   dataStatus: () => http.get('/api/data/status').then(r => r.data),
-  indicators: (code: string, name: string, params: Record<string, number> = {}) =>
+  manifest: () => http.get<DataManifest>('/api/data/manifest').then(r => r.data),
+  indicators: (code: string, name: string, params: Record<string, number | string> = {}) =>
     http.get('/api/indicators/series', { params: { code, name, ...params } }).then(r => r.data),
   backtest: (payload: any) => http.post('/api/backtest/run', payload).then(r => r.data),
-  backtests: () => http.get('/api/backtest/list').then(r => r.data),
+  // 后端返回 {"runs": [...]}；统一解包为数组，供绩效页与历史记录表格使用
+  backtests: () => http.get('/api/backtest/list').then(r => r.data?.runs ?? []),
   performance: (runId: string) => http.get(`/api/analytics/metrics/${runId}`).then(r => r.data),
   sentiment: () => http.get('/api/sentiment/overview').then(r => r.data),
 }

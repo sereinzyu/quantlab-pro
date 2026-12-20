@@ -15,7 +15,9 @@ from app.api import market, system, indicators, backtest, analytics, sentiment
 from app.core.config import settings
 from app.core.errors import install_error_handlers
 from app.database import connection
+from app.providers.registry import get_provider, public_deploy_violation
 from app.scheduler import jobs
+from app.services import ingestion
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s %(message)s")
 log = logging.getLogger("quantlab")
@@ -27,9 +29,15 @@ limiter = Limiter(key_func=get_remote_address, default_limits=["60/minute"])
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
+    p = get_provider()                       # 内含公网/本地数据隔离 fail-closed 校验
+    violation = public_deploy_violation(p)
+    if violation:
+        raise RuntimeError(violation)
     connection.get_conn()
+    boot = ingestion.bootstrap_active_provider()
     jobs.start_scheduler()
-    log.info("QuantLab Pro started, provider=%s", settings.provider)
+    log.info("QuantLab Pro started provider=%s data_type=%s public_display_allowed=%s bootstrap_bars=%s",
+             p.name, p.data_type.value, p.public_display_allowed, boot["bars_written"])
     yield
     jobs.stop_scheduler()
     connection.close_conn()

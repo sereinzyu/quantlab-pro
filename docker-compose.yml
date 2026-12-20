@@ -1,4 +1,5 @@
 services:
+  # 公网演示：只加载明确标注的模拟数据集，启动期 fail-closed 校验隔离
   quantlab:
     build: .
     image: quantlab-pro:0.1.0
@@ -7,12 +8,14 @@ services:
     environment:
       QUANTLAB_ENV: production
       QUANTLAB_TZ: Asia/Shanghai
-      QUANTLAB_DATA_PROVIDER: tencent
-      QUANTLAB_DB_PATH: /app/data/quantlab.duckdb
+      QUANTLAB_PUBLIC_DEPLOY: "true"
+      QUANTLAB_DATA_PROVIDER: demo
+      QUANTLAB_DB_PATH: /app/data/demo-public.duckdb
+      QUANTLAB_DEMO_SEED: "20261220"
       QUANTLAB_SYNC_ENABLED: "true"
       QUANTLAB_ADMIN_TOKEN: ""
     volumes:
-      - quantlab-data:/app/data
+      - quantlab-demo-data:/app/data
     restart: unless-stopped
     healthcheck:
       test: ["CMD", "python", "-c", "import urllib.request;urllib.request.urlopen('http://127.0.0.1:8000/api/health',timeout=3)"]
@@ -20,5 +23,27 @@ services:
       timeout: 5s
       retries: 3
 
+  # 本地研究版：独立服务、独立卷、独立端口，禁止对外暴露
+  # 启用方式：docker compose --profile local-research up quantlab-research
+  quantlab-research:
+    build: .
+    image: quantlab-pro:0.1.0
+    profiles: ["local-research"]
+    ports:
+      - "127.0.0.1:8001:8000"
+    environment:
+      QUANTLAB_ENV: development
+      QUANTLAB_TZ: Asia/Shanghai
+      QUANTLAB_PUBLIC_DEPLOY: "false"
+      QUANTLAB_DATA_PROVIDER: local_research
+      QUANTLAB_DB_PATH: /app/data/research-local.duckdb
+      QUANTLAB_DATASET_DIR: /app/data/datasets
+      QUANTLAB_SYNC_ENABLED: "true"
+      QUANTLAB_ADMIN_TOKEN: ""
+    volumes:
+      - quantlab-research-data:/app/data
+    restart: unless-stopped
+
 volumes:
-  quantlab-data:
+  quantlab-demo-data:
+  quantlab-research-data:

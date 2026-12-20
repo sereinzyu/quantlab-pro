@@ -35,6 +35,13 @@ FastAPI 自动生成：`/docs`（Swagger UI）、`/openapi.json`。
 | 方法 | 路径 | 说明 |
 | --- | --- | --- |
 | GET | `/api/data/status` | 数据源状态、覆盖范围、最近同步、失败原因 |
+| GET | `/api/data/manifest` | 数据清单（第二阶段）：当前 provider、全部 provider 的授权/能力/覆盖、公网隔离规则、库内实际覆盖 |
 | POST | `/api/admin/sync` | 触发日K同步，需 `X-Admin-Token`，匿名 403 |
 
-所有响应都带 `source / updated_at / status`；`status` 取值 `realtime | delayed | historical | synthetic_demo | unavailable`。
+所有响应都带 `source / updated_at / status`；`status` 取值
+`realtime | delayed | historical | synthetic_demo | simulated_ohlcv | open_benchmark_dataset | local_research_snapshot | unavailable`。
+
+第二阶段新增字段：`data_type`（数据类型）、`date_range`（时间范围）、
+`public_display_allowed`（是否允许公开展示）、`license_note`（授权说明）、
+`is_simulated`（是否模拟数据）、`seed` / `capabilities` / `isolation`（`/api/data/manifest`）。
+公网演示模式下这些字段固定标注为 `simulated_ohlcv`，不返回真实行情。

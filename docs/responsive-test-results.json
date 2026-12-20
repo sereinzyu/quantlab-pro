@@ -1,0 +1,3280 @@
+{
+ "total": 545,
+ "passed": 545,
+ "failed": 0,
+ "console_errors": [],
+ "http5xx": [],
+ "failures": [],
+ "results": [
+  {
+   "viewport": "360x800",
+   "check": "无横向溢出(首页)",
+   "pass": true,
+   "detail": "360"
+  },
+  {
+   "viewport": "360x800",
+   "check": "无深色残留区域",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "360x800",
+   "check": "数据标注可见",
+   "pass": true,
+   "detail": "模拟数据 · 非真实行情来源：模拟数据集 DemoDataProvider（seed=20261220）类型：模拟数据（非真实行情）范围：2023-01-03 "
+  },
+  {
+   "viewport": "360x800",
+   "check": "图表不超出容器",
+   "pass": true,
+   "detail": "{'w': 310, 'cw': 310}"
+  },
+  {
+   "viewport": "360x800",
+   "check": "手机端侧栏默认隐藏(在屏外)",
+   "pass": true,
+   "detail": "{'l': -264, 'r': 0, 'w': 264}"
+  },
+  {
+   "viewport": "360x800",
+   "check": "主内容不被导航遮挡",
+   "pass": true,
+   "detail": "{'l': 0, 'r': 360, 'w': 360}"
+  },
+  {
+   "viewport": "360x800",
+   "check": "汉堡菜单打开抽屉且抽屉不超屏",
+   "pass": true,
+   "detail": "{'l': 0, 'r': 264, 'w': 264}"
+  },
+  {
+   "viewport": "360x800",
+   "check": "抽屉打开状态",
+   "pass": true,
+   "detail": "shell drawer-open mobile"
+  },
+  {
+   "viewport": "360x800",
+   "check": "点击导航后自动关闭抽屉",
+   "pass": true,
+   "detail": "shell mobile"
+  },
+  {
+   "viewport": "360x800",
+   "check": "导航路由生效",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/terminal"
+  },
+  {
+   "viewport": "360x800",
+   "check": "hash 路由生效 /overview",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/overview"
+  },
+  {
+   "viewport": "360x800",
+   "check": "无横向溢出 /overview",
+   "pass": true,
+   "detail": "360"
+  },
+  {
+   "viewport": "360x800",
+   "check": "无深色残留 /overview",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "360x800",
+   "check": "图表自适应 /overview",
+   "pass": true,
+   "detail": "{'w': 310, 'cw': 310}"
+  },
+  {
+   "viewport": "360x800",
+   "check": "表格容器不撑开页面 /overview",
+   "pass": true,
+   "detail": "{'client': 310, 'scroll': 480}"
+  },
+  {
+   "viewport": "360x800",
+   "check": "hash 路由生效 /terminal",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/terminal"
+  },
+  {
+   "viewport": "360x800",
+   "check": "无横向溢出 /terminal",
+   "pass": true,
+   "detail": "360"
+  },
+  {
+   "viewport": "360x800",
+   "check": "无深色残留 /terminal",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "360x800",
+   "check": "图表自适应 /terminal",
+   "pass": true,
+   "detail": "{'w': 242, 'cw': 242}"
+  },
+  {
+   "viewport": "360x800",
+   "check": "图表自适应 /terminal",
+   "pass": true,
+   "detail": "{'w': 242, 'cw': 242}"
+  },
+  {
+   "viewport": "360x800",
+   "check": "图表自适应 /terminal",
+   "pass": true,
+   "detail": "{'w': 68, 'cw': 68}"
+  },
+  {
+   "viewport": "360x800",
+   "check": "图表自适应 /terminal",
+   "pass": true,
+   "detail": "{'w': 68, 'cw': 68}"
+  },
+  {
+   "viewport": "360x800",
+   "check": "图表自适应 /terminal",
+   "pass": true,
+   "detail": "{'w': 242, 'cw': 242}"
+  },
+  {
+   "viewport": "360x800",
+   "check": "图表自适应 /terminal",
+   "pass": true,
+   "detail": "{'w': 242, 'cw': 242}"
+  },
+  {
+   "viewport": "360x800",
+   "check": "图表自适应 /terminal",
+   "pass": true,
+   "detail": "{'w': 68, 'cw': 68}"
+  },
+  {
+   "viewport": "360x800",
+   "check": "hash 路由生效 /indicators",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/indicators"
+  },
+  {
+   "viewport": "360x800",
+   "check": "无横向溢出 /indicators",
+   "pass": true,
+   "detail": "360"
+  },
+  {
+   "viewport": "360x800",
+   "check": "无深色残留 /indicators",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "360x800",
+   "check": "图表自适应 /indicators",
+   "pass": true,
+   "detail": "{'w': 310, 'cw': 310}"
+  },
+  {
+   "viewport": "360x800",
+   "check": "hash 路由生效 /strategies",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/strategies"
+  },
+  {
+   "viewport": "360x800",
+   "check": "无横向溢出 /strategies",
+   "pass": true,
+   "detail": "360"
+  },
+  {
+   "viewport": "360x800",
+   "check": "无深色残留 /strategies",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "360x800",
+   "check": "表格容器不撑开页面 /strategies",
+   "pass": true,
+   "detail": "{'client': 310, 'scroll': 480}"
+  },
+  {
+   "viewport": "360x800",
+   "check": "手机端表单单列",
+   "pass": true,
+   "detail": "[310, 310, 310, 310, 310, 310, 310, 310, 310]"
+  },
+  {
+   "viewport": "360x800",
+   "check": "下拉弹层不超屏",
+   "pass": true,
+   "detail": "{'l': 25, 'r': 335, 't': 370, 'b': 486}"
+  },
+  {
+   "viewport": "360x800",
+   "check": "hash 路由生效 /performance",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/performance"
+  },
+  {
+   "viewport": "360x800",
+   "check": "无横向溢出 /performance",
+   "pass": true,
+   "detail": "360"
+  },
+  {
+   "viewport": "360x800",
+   "check": "无深色残留 /performance",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "360x800",
+   "check": "图表自适应 /performance",
+   "pass": true,
+   "detail": "{'w': 310, 'cw': 310}"
+  },
+  {
+   "viewport": "360x800",
+   "check": "表格容器不撑开页面 /performance",
+   "pass": true,
+   "detail": "{'client': 310, 'scroll': 480}"
+  },
+  {
+   "viewport": "360x800",
+   "check": "hash 路由生效 /sentiment",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/sentiment"
+  },
+  {
+   "viewport": "360x800",
+   "check": "无横向溢出 /sentiment",
+   "pass": true,
+   "detail": "360"
+  },
+  {
+   "viewport": "360x800",
+   "check": "无深色残留 /sentiment",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "360x800",
+   "check": "图表自适应 /sentiment",
+   "pass": true,
+   "detail": "{'w': 310, 'cw': 310}"
+  },
+  {
+   "viewport": "360x800",
+   "check": "hash 路由生效 /data",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/data"
+  },
+  {
+   "viewport": "360x800",
+   "check": "无横向溢出 /data",
+   "pass": true,
+   "detail": "360"
+  },
+  {
+   "viewport": "360x800",
+   "check": "无深色残留 /data",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "360x800",
+   "check": "表格容器不撑开页面 /data",
+   "pass": true,
+   "detail": "{'client': 310, 'scroll': 480}"
+  },
+  {
+   "viewport": "360x800",
+   "check": "表格容器不撑开页面 /data",
+   "pass": true,
+   "detail": "{'client': 310, 'scroll': 480}"
+  },
+  {
+   "viewport": "360x800",
+   "check": "表格容器不撑开页面 /data",
+   "pass": true,
+   "detail": "{'client': 310, 'scroll': 480}"
+  },
+  {
+   "viewport": "360x800",
+   "check": "hash 路由生效 /system",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/system"
+  },
+  {
+   "viewport": "360x800",
+   "check": "无横向溢出 /system",
+   "pass": true,
+   "detail": "360"
+  },
+  {
+   "viewport": "360x800",
+   "check": "无深色残留 /system",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "360x800",
+   "check": "表格容器不撑开页面 /system",
+   "pass": true,
+   "detail": "{'client': 310, 'scroll': 480}"
+  },
+  {
+   "viewport": "360x800",
+   "check": "screenshot",
+   "pass": true,
+   "detail": "responsive-360x800-overview.png"
+  },
+  {
+   "viewport": "375x812",
+   "check": "无横向溢出(首页)",
+   "pass": true,
+   "detail": "375"
+  },
+  {
+   "viewport": "375x812",
+   "check": "无深色残留区域",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "375x812",
+   "check": "数据标注可见",
+   "pass": true,
+   "detail": "模拟数据 · 非真实行情来源：模拟数据集 DemoDataProvider（seed=20261220）类型：模拟数据（非真实行情）范围：2023-01-03 "
+  },
+  {
+   "viewport": "375x812",
+   "check": "图表不超出容器",
+   "pass": true,
+   "detail": "{'w': 325, 'cw': 325}"
+  },
+  {
+   "viewport": "375x812",
+   "check": "手机端侧栏默认隐藏(在屏外)",
+   "pass": true,
+   "detail": "{'l': -264, 'r': 0, 'w': 264}"
+  },
+  {
+   "viewport": "375x812",
+   "check": "主内容不被导航遮挡",
+   "pass": true,
+   "detail": "{'l': 0, 'r': 375, 'w': 375}"
+  },
+  {
+   "viewport": "375x812",
+   "check": "汉堡菜单打开抽屉且抽屉不超屏",
+   "pass": true,
+   "detail": "{'l': 0, 'r': 264, 'w': 264}"
+  },
+  {
+   "viewport": "375x812",
+   "check": "抽屉打开状态",
+   "pass": true,
+   "detail": "shell drawer-open mobile"
+  },
+  {
+   "viewport": "375x812",
+   "check": "点击导航后自动关闭抽屉",
+   "pass": true,
+   "detail": "shell mobile"
+  },
+  {
+   "viewport": "375x812",
+   "check": "导航路由生效",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/terminal"
+  },
+  {
+   "viewport": "375x812",
+   "check": "hash 路由生效 /overview",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/overview"
+  },
+  {
+   "viewport": "375x812",
+   "check": "无横向溢出 /overview",
+   "pass": true,
+   "detail": "375"
+  },
+  {
+   "viewport": "375x812",
+   "check": "无深色残留 /overview",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "375x812",
+   "check": "图表自适应 /overview",
+   "pass": true,
+   "detail": "{'w': 325, 'cw': 325}"
+  },
+  {
+   "viewport": "375x812",
+   "check": "表格容器不撑开页面 /overview",
+   "pass": true,
+   "detail": "{'client': 325, 'scroll': 480}"
+  },
+  {
+   "viewport": "375x812",
+   "check": "hash 路由生效 /terminal",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/terminal"
+  },
+  {
+   "viewport": "375x812",
+   "check": "无横向溢出 /terminal",
+   "pass": true,
+   "detail": "375"
+  },
+  {
+   "viewport": "375x812",
+   "check": "无深色残留 /terminal",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "375x812",
+   "check": "图表自适应 /terminal",
+   "pass": true,
+   "detail": "{'w': 256, 'cw': 256}"
+  },
+  {
+   "viewport": "375x812",
+   "check": "图表自适应 /terminal",
+   "pass": true,
+   "detail": "{'w': 256, 'cw': 256}"
+  },
+  {
+   "viewport": "375x812",
+   "check": "图表自适应 /terminal",
+   "pass": true,
+   "detail": "{'w': 68, 'cw': 68}"
+  },
+  {
+   "viewport": "375x812",
+   "check": "图表自适应 /terminal",
+   "pass": true,
+   "detail": "{'w': 68, 'cw': 68}"
+  },
+  {
+   "viewport": "375x812",
+   "check": "图表自适应 /terminal",
+   "pass": true,
+   "detail": "{'w': 256, 'cw': 256}"
+  },
+  {
+   "viewport": "375x812",
+   "check": "图表自适应 /terminal",
+   "pass": true,
+   "detail": "{'w': 256, 'cw': 256}"
+  },
+  {
+   "viewport": "375x812",
+   "check": "图表自适应 /terminal",
+   "pass": true,
+   "detail": "{'w': 68, 'cw': 68}"
+  },
+  {
+   "viewport": "375x812",
+   "check": "hash 路由生效 /indicators",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/indicators"
+  },
+  {
+   "viewport": "375x812",
+   "check": "无横向溢出 /indicators",
+   "pass": true,
+   "detail": "375"
+  },
+  {
+   "viewport": "375x812",
+   "check": "无深色残留 /indicators",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "375x812",
+   "check": "图表自适应 /indicators",
+   "pass": true,
+   "detail": "{'w': 325, 'cw': 325}"
+  },
+  {
+   "viewport": "375x812",
+   "check": "hash 路由生效 /strategies",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/strategies"
+  },
+  {
+   "viewport": "375x812",
+   "check": "无横向溢出 /strategies",
+   "pass": true,
+   "detail": "375"
+  },
+  {
+   "viewport": "375x812",
+   "check": "无深色残留 /strategies",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "375x812",
+   "check": "表格容器不撑开页面 /strategies",
+   "pass": true,
+   "detail": "{'client': 325, 'scroll': 480}"
+  },
+  {
+   "viewport": "375x812",
+   "check": "手机端表单单列",
+   "pass": true,
+   "detail": "[325, 325, 325, 325, 325, 325, 325, 325, 325]"
+  },
+  {
+   "viewport": "375x812",
+   "check": "下拉弹层不超屏",
+   "pass": true,
+   "detail": "{'l': 25, 'r': 350, 't': 370, 'b': 486}"
+  },
+  {
+   "viewport": "375x812",
+   "check": "hash 路由生效 /performance",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/performance"
+  },
+  {
+   "viewport": "375x812",
+   "check": "无横向溢出 /performance",
+   "pass": true,
+   "detail": "375"
+  },
+  {
+   "viewport": "375x812",
+   "check": "无深色残留 /performance",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "375x812",
+   "check": "图表自适应 /performance",
+   "pass": true,
+   "detail": "{'w': 325, 'cw': 325}"
+  },
+  {
+   "viewport": "375x812",
+   "check": "表格容器不撑开页面 /performance",
+   "pass": true,
+   "detail": "{'client': 325, 'scroll': 480}"
+  },
+  {
+   "viewport": "375x812",
+   "check": "hash 路由生效 /sentiment",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/sentiment"
+  },
+  {
+   "viewport": "375x812",
+   "check": "无横向溢出 /sentiment",
+   "pass": true,
+   "detail": "375"
+  },
+  {
+   "viewport": "375x812",
+   "check": "无深色残留 /sentiment",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "375x812",
+   "check": "图表自适应 /sentiment",
+   "pass": true,
+   "detail": "{'w': 325, 'cw': 325}"
+  },
+  {
+   "viewport": "375x812",
+   "check": "hash 路由生效 /data",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/data"
+  },
+  {
+   "viewport": "375x812",
+   "check": "无横向溢出 /data",
+   "pass": true,
+   "detail": "375"
+  },
+  {
+   "viewport": "375x812",
+   "check": "无深色残留 /data",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "375x812",
+   "check": "表格容器不撑开页面 /data",
+   "pass": true,
+   "detail": "{'client': 325, 'scroll': 480}"
+  },
+  {
+   "viewport": "375x812",
+   "check": "表格容器不撑开页面 /data",
+   "pass": true,
+   "detail": "{'client': 325, 'scroll': 480}"
+  },
+  {
+   "viewport": "375x812",
+   "check": "表格容器不撑开页面 /data",
+   "pass": true,
+   "detail": "{'client': 325, 'scroll': 480}"
+  },
+  {
+   "viewport": "375x812",
+   "check": "hash 路由生效 /system",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/system"
+  },
+  {
+   "viewport": "375x812",
+   "check": "无横向溢出 /system",
+   "pass": true,
+   "detail": "375"
+  },
+  {
+   "viewport": "375x812",
+   "check": "无深色残留 /system",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "375x812",
+   "check": "表格容器不撑开页面 /system",
+   "pass": true,
+   "detail": "{'client': 325, 'scroll': 480}"
+  },
+  {
+   "viewport": "375x812",
+   "check": "screenshot",
+   "pass": true,
+   "detail": "responsive-375x812-overview.png"
+  },
+  {
+   "viewport": "390x844",
+   "check": "无横向溢出(首页)",
+   "pass": true,
+   "detail": "390"
+  },
+  {
+   "viewport": "390x844",
+   "check": "无深色残留区域",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "390x844",
+   "check": "数据标注可见",
+   "pass": true,
+   "detail": "模拟数据 · 非真实行情来源：模拟数据集 DemoDataProvider（seed=20261220）类型：模拟数据（非真实行情）范围：2023-01-03 "
+  },
+  {
+   "viewport": "390x844",
+   "check": "图表不超出容器",
+   "pass": true,
+   "detail": "{'w': 340, 'cw': 340}"
+  },
+  {
+   "viewport": "390x844",
+   "check": "手机端侧栏默认隐藏(在屏外)",
+   "pass": true,
+   "detail": "{'l': -264, 'r': 0, 'w': 264}"
+  },
+  {
+   "viewport": "390x844",
+   "check": "主内容不被导航遮挡",
+   "pass": true,
+   "detail": "{'l': 0, 'r': 390, 'w': 390}"
+  },
+  {
+   "viewport": "390x844",
+   "check": "汉堡菜单打开抽屉且抽屉不超屏",
+   "pass": true,
+   "detail": "{'l': 0, 'r': 264, 'w': 264}"
+  },
+  {
+   "viewport": "390x844",
+   "check": "抽屉打开状态",
+   "pass": true,
+   "detail": "shell drawer-open mobile"
+  },
+  {
+   "viewport": "390x844",
+   "check": "点击导航后自动关闭抽屉",
+   "pass": true,
+   "detail": "shell mobile"
+  },
+  {
+   "viewport": "390x844",
+   "check": "导航路由生效",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/terminal"
+  },
+  {
+   "viewport": "390x844",
+   "check": "hash 路由生效 /overview",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/overview"
+  },
+  {
+   "viewport": "390x844",
+   "check": "无横向溢出 /overview",
+   "pass": true,
+   "detail": "390"
+  },
+  {
+   "viewport": "390x844",
+   "check": "无深色残留 /overview",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "390x844",
+   "check": "图表自适应 /overview",
+   "pass": true,
+   "detail": "{'w': 340, 'cw': 340}"
+  },
+  {
+   "viewport": "390x844",
+   "check": "表格容器不撑开页面 /overview",
+   "pass": true,
+   "detail": "{'client': 340, 'scroll': 480}"
+  },
+  {
+   "viewport": "390x844",
+   "check": "hash 路由生效 /terminal",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/terminal"
+  },
+  {
+   "viewport": "390x844",
+   "check": "无横向溢出 /terminal",
+   "pass": true,
+   "detail": "390"
+  },
+  {
+   "viewport": "390x844",
+   "check": "无深色残留 /terminal",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "390x844",
+   "check": "图表自适应 /terminal",
+   "pass": true,
+   "detail": "{'w': 272, 'cw': 272}"
+  },
+  {
+   "viewport": "390x844",
+   "check": "图表自适应 /terminal",
+   "pass": true,
+   "detail": "{'w': 272, 'cw': 272}"
+  },
+  {
+   "viewport": "390x844",
+   "check": "图表自适应 /terminal",
+   "pass": true,
+   "detail": "{'w': 68, 'cw': 68}"
+  },
+  {
+   "viewport": "390x844",
+   "check": "图表自适应 /terminal",
+   "pass": true,
+   "detail": "{'w': 68, 'cw': 68}"
+  },
+  {
+   "viewport": "390x844",
+   "check": "图表自适应 /terminal",
+   "pass": true,
+   "detail": "{'w': 272, 'cw': 272}"
+  },
+  {
+   "viewport": "390x844",
+   "check": "图表自适应 /terminal",
+   "pass": true,
+   "detail": "{'w': 272, 'cw': 272}"
+  },
+  {
+   "viewport": "390x844",
+   "check": "图表自适应 /terminal",
+   "pass": true,
+   "detail": "{'w': 68, 'cw': 68}"
+  },
+  {
+   "viewport": "390x844",
+   "check": "hash 路由生效 /indicators",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/indicators"
+  },
+  {
+   "viewport": "390x844",
+   "check": "无横向溢出 /indicators",
+   "pass": true,
+   "detail": "390"
+  },
+  {
+   "viewport": "390x844",
+   "check": "无深色残留 /indicators",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "390x844",
+   "check": "图表自适应 /indicators",
+   "pass": true,
+   "detail": "{'w': 340, 'cw': 340}"
+  },
+  {
+   "viewport": "390x844",
+   "check": "hash 路由生效 /strategies",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/strategies"
+  },
+  {
+   "viewport": "390x844",
+   "check": "无横向溢出 /strategies",
+   "pass": true,
+   "detail": "390"
+  },
+  {
+   "viewport": "390x844",
+   "check": "无深色残留 /strategies",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "390x844",
+   "check": "表格容器不撑开页面 /strategies",
+   "pass": true,
+   "detail": "{'client': 340, 'scroll': 480}"
+  },
+  {
+   "viewport": "390x844",
+   "check": "手机端表单单列",
+   "pass": true,
+   "detail": "[340, 340, 340, 340, 340, 340, 340, 340, 340]"
+  },
+  {
+   "viewport": "390x844",
+   "check": "下拉弹层不超屏",
+   "pass": true,
+   "detail": "{'l': 25, 'r': 365, 't': 370, 'b': 486}"
+  },
+  {
+   "viewport": "390x844",
+   "check": "hash 路由生效 /performance",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/performance"
+  },
+  {
+   "viewport": "390x844",
+   "check": "无横向溢出 /performance",
+   "pass": true,
+   "detail": "390"
+  },
+  {
+   "viewport": "390x844",
+   "check": "无深色残留 /performance",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "390x844",
+   "check": "图表自适应 /performance",
+   "pass": true,
+   "detail": "{'w': 340, 'cw': 340}"
+  },
+  {
+   "viewport": "390x844",
+   "check": "表格容器不撑开页面 /performance",
+   "pass": true,
+   "detail": "{'client': 340, 'scroll': 480}"
+  },
+  {
+   "viewport": "390x844",
+   "check": "hash 路由生效 /sentiment",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/sentiment"
+  },
+  {
+   "viewport": "390x844",
+   "check": "无横向溢出 /sentiment",
+   "pass": true,
+   "detail": "390"
+  },
+  {
+   "viewport": "390x844",
+   "check": "无深色残留 /sentiment",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "390x844",
+   "check": "图表自适应 /sentiment",
+   "pass": true,
+   "detail": "{'w': 340, 'cw': 340}"
+  },
+  {
+   "viewport": "390x844",
+   "check": "hash 路由生效 /data",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/data"
+  },
+  {
+   "viewport": "390x844",
+   "check": "无横向溢出 /data",
+   "pass": true,
+   "detail": "390"
+  },
+  {
+   "viewport": "390x844",
+   "check": "无深色残留 /data",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "390x844",
+   "check": "表格容器不撑开页面 /data",
+   "pass": true,
+   "detail": "{'client': 340, 'scroll': 480}"
+  },
+  {
+   "viewport": "390x844",
+   "check": "表格容器不撑开页面 /data",
+   "pass": true,
+   "detail": "{'client': 340, 'scroll': 480}"
+  },
+  {
+   "viewport": "390x844",
+   "check": "表格容器不撑开页面 /data",
+   "pass": true,
+   "detail": "{'client': 340, 'scroll': 480}"
+  },
+  {
+   "viewport": "390x844",
+   "check": "hash 路由生效 /system",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/system"
+  },
+  {
+   "viewport": "390x844",
+   "check": "无横向溢出 /system",
+   "pass": true,
+   "detail": "390"
+  },
+  {
+   "viewport": "390x844",
+   "check": "无深色残留 /system",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "390x844",
+   "check": "表格容器不撑开页面 /system",
+   "pass": true,
+   "detail": "{'client': 340, 'scroll': 480}"
+  },
+  {
+   "viewport": "390x844",
+   "check": "screenshot",
+   "pass": true,
+   "detail": "responsive-390x844-overview.png"
+  },
+  {
+   "viewport": "390x844",
+   "check": "screenshot",
+   "pass": true,
+   "detail": "responsive-390x844-terminal.png"
+  },
+  {
+   "viewport": "412x915",
+   "check": "无横向溢出(首页)",
+   "pass": true,
+   "detail": "412"
+  },
+  {
+   "viewport": "412x915",
+   "check": "无深色残留区域",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "412x915",
+   "check": "数据标注可见",
+   "pass": true,
+   "detail": "模拟数据 · 非真实行情来源：模拟数据集 DemoDataProvider（seed=20261220）类型：模拟数据（非真实行情）范围：2023-01-03 "
+  },
+  {
+   "viewport": "412x915",
+   "check": "图表不超出容器",
+   "pass": true,
+   "detail": "{'w': 362, 'cw': 362}"
+  },
+  {
+   "viewport": "412x915",
+   "check": "手机端侧栏默认隐藏(在屏外)",
+   "pass": true,
+   "detail": "{'l': -264, 'r': 0, 'w': 264}"
+  },
+  {
+   "viewport": "412x915",
+   "check": "主内容不被导航遮挡",
+   "pass": true,
+   "detail": "{'l': 0, 'r': 412, 'w': 412}"
+  },
+  {
+   "viewport": "412x915",
+   "check": "汉堡菜单打开抽屉且抽屉不超屏",
+   "pass": true,
+   "detail": "{'l': 0, 'r': 264, 'w': 264}"
+  },
+  {
+   "viewport": "412x915",
+   "check": "抽屉打开状态",
+   "pass": true,
+   "detail": "shell drawer-open mobile"
+  },
+  {
+   "viewport": "412x915",
+   "check": "点击导航后自动关闭抽屉",
+   "pass": true,
+   "detail": "shell mobile"
+  },
+  {
+   "viewport": "412x915",
+   "check": "导航路由生效",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/terminal"
+  },
+  {
+   "viewport": "412x915",
+   "check": "hash 路由生效 /overview",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/overview"
+  },
+  {
+   "viewport": "412x915",
+   "check": "无横向溢出 /overview",
+   "pass": true,
+   "detail": "412"
+  },
+  {
+   "viewport": "412x915",
+   "check": "无深色残留 /overview",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "412x915",
+   "check": "图表自适应 /overview",
+   "pass": true,
+   "detail": "{'w': 362, 'cw': 362}"
+  },
+  {
+   "viewport": "412x915",
+   "check": "表格容器不撑开页面 /overview",
+   "pass": true,
+   "detail": "{'client': 362, 'scroll': 480}"
+  },
+  {
+   "viewport": "412x915",
+   "check": "hash 路由生效 /terminal",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/terminal"
+  },
+  {
+   "viewport": "412x915",
+   "check": "无横向溢出 /terminal",
+   "pass": true,
+   "detail": "412"
+  },
+  {
+   "viewport": "412x915",
+   "check": "无深色残留 /terminal",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "412x915",
+   "check": "图表自适应 /terminal",
+   "pass": true,
+   "detail": "{'w': 294, 'cw': 294}"
+  },
+  {
+   "viewport": "412x915",
+   "check": "图表自适应 /terminal",
+   "pass": true,
+   "detail": "{'w': 294, 'cw': 294}"
+  },
+  {
+   "viewport": "412x915",
+   "check": "图表自适应 /terminal",
+   "pass": true,
+   "detail": "{'w': 68, 'cw': 68}"
+  },
+  {
+   "viewport": "412x915",
+   "check": "图表自适应 /terminal",
+   "pass": true,
+   "detail": "{'w': 68, 'cw': 68}"
+  },
+  {
+   "viewport": "412x915",
+   "check": "图表自适应 /terminal",
+   "pass": true,
+   "detail": "{'w': 294, 'cw': 294}"
+  },
+  {
+   "viewport": "412x915",
+   "check": "图表自适应 /terminal",
+   "pass": true,
+   "detail": "{'w': 294, 'cw': 294}"
+  },
+  {
+   "viewport": "412x915",
+   "check": "图表自适应 /terminal",
+   "pass": true,
+   "detail": "{'w': 68, 'cw': 68}"
+  },
+  {
+   "viewport": "412x915",
+   "check": "hash 路由生效 /indicators",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/indicators"
+  },
+  {
+   "viewport": "412x915",
+   "check": "无横向溢出 /indicators",
+   "pass": true,
+   "detail": "412"
+  },
+  {
+   "viewport": "412x915",
+   "check": "无深色残留 /indicators",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "412x915",
+   "check": "图表自适应 /indicators",
+   "pass": true,
+   "detail": "{'w': 362, 'cw': 362}"
+  },
+  {
+   "viewport": "412x915",
+   "check": "hash 路由生效 /strategies",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/strategies"
+  },
+  {
+   "viewport": "412x915",
+   "check": "无横向溢出 /strategies",
+   "pass": true,
+   "detail": "412"
+  },
+  {
+   "viewport": "412x915",
+   "check": "无深色残留 /strategies",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "412x915",
+   "check": "表格容器不撑开页面 /strategies",
+   "pass": true,
+   "detail": "{'client': 362, 'scroll': 480}"
+  },
+  {
+   "viewport": "412x915",
+   "check": "手机端表单单列",
+   "pass": true,
+   "detail": "[362, 362, 362, 362, 362, 362, 362, 362, 362]"
+  },
+  {
+   "viewport": "412x915",
+   "check": "下拉弹层不超屏",
+   "pass": true,
+   "detail": "{'l': 25, 'r': 387, 't': 370, 'b': 486}"
+  },
+  {
+   "viewport": "412x915",
+   "check": "hash 路由生效 /performance",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/performance"
+  },
+  {
+   "viewport": "412x915",
+   "check": "无横向溢出 /performance",
+   "pass": true,
+   "detail": "412"
+  },
+  {
+   "viewport": "412x915",
+   "check": "无深色残留 /performance",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "412x915",
+   "check": "图表自适应 /performance",
+   "pass": true,
+   "detail": "{'w': 362, 'cw': 362}"
+  },
+  {
+   "viewport": "412x915",
+   "check": "表格容器不撑开页面 /performance",
+   "pass": true,
+   "detail": "{'client': 362, 'scroll': 480}"
+  },
+  {
+   "viewport": "412x915",
+   "check": "hash 路由生效 /sentiment",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/sentiment"
+  },
+  {
+   "viewport": "412x915",
+   "check": "无横向溢出 /sentiment",
+   "pass": true,
+   "detail": "412"
+  },
+  {
+   "viewport": "412x915",
+   "check": "无深色残留 /sentiment",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "412x915",
+   "check": "图表自适应 /sentiment",
+   "pass": true,
+   "detail": "{'w': 362, 'cw': 362}"
+  },
+  {
+   "viewport": "412x915",
+   "check": "hash 路由生效 /data",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/data"
+  },
+  {
+   "viewport": "412x915",
+   "check": "无横向溢出 /data",
+   "pass": true,
+   "detail": "412"
+  },
+  {
+   "viewport": "412x915",
+   "check": "无深色残留 /data",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "412x915",
+   "check": "表格容器不撑开页面 /data",
+   "pass": true,
+   "detail": "{'client': 362, 'scroll': 480}"
+  },
+  {
+   "viewport": "412x915",
+   "check": "表格容器不撑开页面 /data",
+   "pass": true,
+   "detail": "{'client': 362, 'scroll': 480}"
+  },
+  {
+   "viewport": "412x915",
+   "check": "表格容器不撑开页面 /data",
+   "pass": true,
+   "detail": "{'client': 362, 'scroll': 480}"
+  },
+  {
+   "viewport": "412x915",
+   "check": "hash 路由生效 /system",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/system"
+  },
+  {
+   "viewport": "412x915",
+   "check": "无横向溢出 /system",
+   "pass": true,
+   "detail": "412"
+  },
+  {
+   "viewport": "412x915",
+   "check": "无深色残留 /system",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "412x915",
+   "check": "表格容器不撑开页面 /system",
+   "pass": true,
+   "detail": "{'client': 362, 'scroll': 480}"
+  },
+  {
+   "viewport": "412x915",
+   "check": "screenshot",
+   "pass": true,
+   "detail": "responsive-412x915-overview.png"
+  },
+  {
+   "viewport": "768x1024",
+   "check": "无横向溢出(首页)",
+   "pass": true,
+   "detail": "768"
+  },
+  {
+   "viewport": "768x1024",
+   "check": "无深色残留区域",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "768x1024",
+   "check": "数据标注可见",
+   "pass": true,
+   "detail": "模拟数据 · 非真实行情来源：模拟数据集 DemoDataProvider（seed=20261220）类型：模拟数据（非真实行情）范围：2023-01-03 "
+  },
+  {
+   "viewport": "768x1024",
+   "check": "图表不超出容器",
+   "pass": true,
+   "detail": "{'w': 646, 'cw': 646}"
+  },
+  {
+   "viewport": "768x1024",
+   "check": "平板默认侧栏折叠",
+   "pass": true,
+   "detail": "shell collapsed"
+  },
+  {
+   "viewport": "768x1024",
+   "check": "平板可展开侧栏",
+   "pass": true,
+   "detail": "shell"
+  },
+  {
+   "viewport": "768x1024",
+   "check": "平板主内容不重叠",
+   "pass": true,
+   "detail": "({'l': 0, 'r': 220, 'w': 220}, {'l': 220, 'r': 768, 'w': 548})"
+  },
+  {
+   "viewport": "768x1024",
+   "check": "hash 路由生效 /overview",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/overview"
+  },
+  {
+   "viewport": "768x1024",
+   "check": "无横向溢出 /overview",
+   "pass": true,
+   "detail": "768"
+  },
+  {
+   "viewport": "768x1024",
+   "check": "无深色残留 /overview",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "768x1024",
+   "check": "图表自适应 /overview",
+   "pass": true,
+   "detail": "{'w': 646, 'cw': 646}"
+  },
+  {
+   "viewport": "768x1024",
+   "check": "表格容器不撑开页面 /overview",
+   "pass": true,
+   "detail": "{'client': 646, 'scroll': 646}"
+  },
+  {
+   "viewport": "768x1024",
+   "check": "hash 路由生效 /terminal",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/terminal"
+  },
+  {
+   "viewport": "768x1024",
+   "check": "无横向溢出 /terminal",
+   "pass": true,
+   "detail": "768"
+  },
+  {
+   "viewport": "768x1024",
+   "check": "无深色残留 /terminal",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "768x1024",
+   "check": "图表自适应 /terminal",
+   "pass": true,
+   "detail": "{'w': 578, 'cw': 578}"
+  },
+  {
+   "viewport": "768x1024",
+   "check": "图表自适应 /terminal",
+   "pass": true,
+   "detail": "{'w': 578, 'cw': 578}"
+  },
+  {
+   "viewport": "768x1024",
+   "check": "图表自适应 /terminal",
+   "pass": true,
+   "detail": "{'w': 68, 'cw': 68}"
+  },
+  {
+   "viewport": "768x1024",
+   "check": "图表自适应 /terminal",
+   "pass": true,
+   "detail": "{'w': 68, 'cw': 68}"
+  },
+  {
+   "viewport": "768x1024",
+   "check": "图表自适应 /terminal",
+   "pass": true,
+   "detail": "{'w': 578, 'cw': 578}"
+  },
+  {
+   "viewport": "768x1024",
+   "check": "图表自适应 /terminal",
+   "pass": true,
+   "detail": "{'w': 578, 'cw': 578}"
+  },
+  {
+   "viewport": "768x1024",
+   "check": "图表自适应 /terminal",
+   "pass": true,
+   "detail": "{'w': 68, 'cw': 68}"
+  },
+  {
+   "viewport": "768x1024",
+   "check": "hash 路由生效 /indicators",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/indicators"
+  },
+  {
+   "viewport": "768x1024",
+   "check": "无横向溢出 /indicators",
+   "pass": true,
+   "detail": "768"
+  },
+  {
+   "viewport": "768x1024",
+   "check": "无深色残留 /indicators",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "768x1024",
+   "check": "图表自适应 /indicators",
+   "pass": true,
+   "detail": "{'w': 646, 'cw': 646}"
+  },
+  {
+   "viewport": "768x1024",
+   "check": "hash 路由生效 /strategies",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/strategies"
+  },
+  {
+   "viewport": "768x1024",
+   "check": "无横向溢出 /strategies",
+   "pass": true,
+   "detail": "768"
+  },
+  {
+   "viewport": "768x1024",
+   "check": "无深色残留 /strategies",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "768x1024",
+   "check": "表格容器不撑开页面 /strategies",
+   "pass": true,
+   "detail": "{'client': 646, 'scroll': 646}"
+  },
+  {
+   "viewport": "768x1024",
+   "check": "下拉弹层不超屏",
+   "pass": true,
+   "detail": "{'l': 213, 'r': 739, 't': 274, 'b': 390}"
+  },
+  {
+   "viewport": "768x1024",
+   "check": "hash 路由生效 /performance",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/performance"
+  },
+  {
+   "viewport": "768x1024",
+   "check": "无横向溢出 /performance",
+   "pass": true,
+   "detail": "768"
+  },
+  {
+   "viewport": "768x1024",
+   "check": "无深色残留 /performance",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "768x1024",
+   "check": "图表自适应 /performance",
+   "pass": true,
+   "detail": "{'w': 646, 'cw': 646}"
+  },
+  {
+   "viewport": "768x1024",
+   "check": "表格容器不撑开页面 /performance",
+   "pass": true,
+   "detail": "{'client': 646, 'scroll': 646}"
+  },
+  {
+   "viewport": "768x1024",
+   "check": "hash 路由生效 /sentiment",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/sentiment"
+  },
+  {
+   "viewport": "768x1024",
+   "check": "无横向溢出 /sentiment",
+   "pass": true,
+   "detail": "768"
+  },
+  {
+   "viewport": "768x1024",
+   "check": "无深色残留 /sentiment",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "768x1024",
+   "check": "图表自适应 /sentiment",
+   "pass": true,
+   "detail": "{'w': 646, 'cw': 646}"
+  },
+  {
+   "viewport": "768x1024",
+   "check": "hash 路由生效 /data",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/data"
+  },
+  {
+   "viewport": "768x1024",
+   "check": "无横向溢出 /data",
+   "pass": true,
+   "detail": "768"
+  },
+  {
+   "viewport": "768x1024",
+   "check": "无深色残留 /data",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "768x1024",
+   "check": "表格容器不撑开页面 /data",
+   "pass": true,
+   "detail": "{'client': 646, 'scroll': 646}"
+  },
+  {
+   "viewport": "768x1024",
+   "check": "表格容器不撑开页面 /data",
+   "pass": true,
+   "detail": "{'client': 646, 'scroll': 646}"
+  },
+  {
+   "viewport": "768x1024",
+   "check": "表格容器不撑开页面 /data",
+   "pass": true,
+   "detail": "{'client': 646, 'scroll': 646}"
+  },
+  {
+   "viewport": "768x1024",
+   "check": "hash 路由生效 /system",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/system"
+  },
+  {
+   "viewport": "768x1024",
+   "check": "无横向溢出 /system",
+   "pass": true,
+   "detail": "768"
+  },
+  {
+   "viewport": "768x1024",
+   "check": "无深色残留 /system",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "768x1024",
+   "check": "表格容器不撑开页面 /system",
+   "pass": true,
+   "detail": "{'client': 646, 'scroll': 646}"
+  },
+  {
+   "viewport": "768x1024",
+   "check": "screenshot",
+   "pass": true,
+   "detail": "responsive-768x1024-overview.png"
+  },
+  {
+   "viewport": "768x1024",
+   "check": "screenshot",
+   "pass": true,
+   "detail": "responsive-768x1024-terminal.png"
+  },
+  {
+   "viewport": "1024x768",
+   "check": "无横向溢出(首页)",
+   "pass": true,
+   "detail": "1024"
+  },
+  {
+   "viewport": "1024x768",
+   "check": "无深色残留区域",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "1024x768",
+   "check": "数据标注可见",
+   "pass": true,
+   "detail": "模拟数据 · 非真实行情来源：模拟数据集 DemoDataProvider（seed=20261220）类型：模拟数据（非真实行情）范围：2023-01-03 "
+  },
+  {
+   "viewport": "1024x768",
+   "check": "图表不超出容器",
+   "pass": true,
+   "detail": "{'w': 350, 'cw': 350}"
+  },
+  {
+   "viewport": "1024x768",
+   "check": "桌面端侧栏常驻",
+   "pass": true,
+   "detail": "{'l': 0, 'r': 220, 'w': 220}"
+  },
+  {
+   "viewport": "1024x768",
+   "check": "桌面主内容不重叠",
+   "pass": true,
+   "detail": "({'l': 0, 'r': 220, 'w': 220}, {'l': 220, 'r': 1024, 'w': 804})"
+  },
+  {
+   "viewport": "1024x768",
+   "check": "hash 路由生效 /overview",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/overview"
+  },
+  {
+   "viewport": "1024x768",
+   "check": "无横向溢出 /overview",
+   "pass": true,
+   "detail": "1024"
+  },
+  {
+   "viewport": "1024x768",
+   "check": "无深色残留 /overview",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "1024x768",
+   "check": "图表自适应 /overview",
+   "pass": true,
+   "detail": "{'w': 350, 'cw': 350}"
+  },
+  {
+   "viewport": "1024x768",
+   "check": "表格容器不撑开页面 /overview",
+   "pass": true,
+   "detail": "{'client': 350, 'scroll': 520}"
+  },
+  {
+   "viewport": "1024x768",
+   "check": "hash 路由生效 /terminal",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/terminal"
+  },
+  {
+   "viewport": "1024x768",
+   "check": "无横向溢出 /terminal",
+   "pass": true,
+   "detail": "1024"
+  },
+  {
+   "viewport": "1024x768",
+   "check": "无深色残留 /terminal",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "1024x768",
+   "check": "图表自适应 /terminal",
+   "pass": true,
+   "detail": "{'w': 674, 'cw': 674}"
+  },
+  {
+   "viewport": "1024x768",
+   "check": "图表自适应 /terminal",
+   "pass": true,
+   "detail": "{'w': 674, 'cw': 674}"
+  },
+  {
+   "viewport": "1024x768",
+   "check": "图表自适应 /terminal",
+   "pass": true,
+   "detail": "{'w': 68, 'cw': 68}"
+  },
+  {
+   "viewport": "1024x768",
+   "check": "图表自适应 /terminal",
+   "pass": true,
+   "detail": "{'w': 68, 'cw': 68}"
+  },
+  {
+   "viewport": "1024x768",
+   "check": "图表自适应 /terminal",
+   "pass": true,
+   "detail": "{'w': 674, 'cw': 674}"
+  },
+  {
+   "viewport": "1024x768",
+   "check": "图表自适应 /terminal",
+   "pass": true,
+   "detail": "{'w': 674, 'cw': 674}"
+  },
+  {
+   "viewport": "1024x768",
+   "check": "图表自适应 /terminal",
+   "pass": true,
+   "detail": "{'w': 68, 'cw': 68}"
+  },
+  {
+   "viewport": "1024x768",
+   "check": "hash 路由生效 /indicators",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/indicators"
+  },
+  {
+   "viewport": "1024x768",
+   "check": "无横向溢出 /indicators",
+   "pass": true,
+   "detail": "1024"
+  },
+  {
+   "viewport": "1024x768",
+   "check": "无深色残留 /indicators",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "1024x768",
+   "check": "图表自适应 /indicators",
+   "pass": true,
+   "detail": "{'w': 742, 'cw': 742}"
+  },
+  {
+   "viewport": "1024x768",
+   "check": "hash 路由生效 /strategies",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/strategies"
+  },
+  {
+   "viewport": "1024x768",
+   "check": "无横向溢出 /strategies",
+   "pass": true,
+   "detail": "1024"
+  },
+  {
+   "viewport": "1024x768",
+   "check": "无深色残留 /strategies",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "1024x768",
+   "check": "表格容器不撑开页面 /strategies",
+   "pass": true,
+   "detail": "{'client': 742, 'scroll': 742}"
+  },
+  {
+   "viewport": "1024x768",
+   "check": "下拉弹层不超屏",
+   "pass": true,
+   "detail": "{'l': 371, 'r': 601, 't': 276, 'b': 392}"
+  },
+  {
+   "viewport": "1024x768",
+   "check": "hash 路由生效 /performance",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/performance"
+  },
+  {
+   "viewport": "1024x768",
+   "check": "无横向溢出 /performance",
+   "pass": true,
+   "detail": "1024"
+  },
+  {
+   "viewport": "1024x768",
+   "check": "无深色残留 /performance",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "1024x768",
+   "check": "图表自适应 /performance",
+   "pass": true,
+   "detail": "{'w': 350, 'cw': 350}"
+  },
+  {
+   "viewport": "1024x768",
+   "check": "表格容器不撑开页面 /performance",
+   "pass": true,
+   "detail": "{'client': 350, 'scroll': 520}"
+  },
+  {
+   "viewport": "1024x768",
+   "check": "hash 路由生效 /sentiment",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/sentiment"
+  },
+  {
+   "viewport": "1024x768",
+   "check": "无横向溢出 /sentiment",
+   "pass": true,
+   "detail": "1024"
+  },
+  {
+   "viewport": "1024x768",
+   "check": "无深色残留 /sentiment",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "1024x768",
+   "check": "图表自适应 /sentiment",
+   "pass": true,
+   "detail": "{'w': 350, 'cw': 350}"
+  },
+  {
+   "viewport": "1024x768",
+   "check": "hash 路由生效 /data",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/data"
+  },
+  {
+   "viewport": "1024x768",
+   "check": "无横向溢出 /data",
+   "pass": true,
+   "detail": "1024"
+  },
+  {
+   "viewport": "1024x768",
+   "check": "无深色残留 /data",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "1024x768",
+   "check": "表格容器不撑开页面 /data",
+   "pass": true,
+   "detail": "{'client': 350, 'scroll': 520}"
+  },
+  {
+   "viewport": "1024x768",
+   "check": "表格容器不撑开页面 /data",
+   "pass": true,
+   "detail": "{'client': 350, 'scroll': 520}"
+  },
+  {
+   "viewport": "1024x768",
+   "check": "表格容器不撑开页面 /data",
+   "pass": true,
+   "detail": "{'client': 742, 'scroll': 742}"
+  },
+  {
+   "viewport": "1024x768",
+   "check": "hash 路由生效 /system",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/system"
+  },
+  {
+   "viewport": "1024x768",
+   "check": "无横向溢出 /system",
+   "pass": true,
+   "detail": "1024"
+  },
+  {
+   "viewport": "1024x768",
+   "check": "无深色残留 /system",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "1024x768",
+   "check": "表格容器不撑开页面 /system",
+   "pass": true,
+   "detail": "{'client': 350, 'scroll': 520}"
+  },
+  {
+   "viewport": "1024x768",
+   "check": "screenshot",
+   "pass": true,
+   "detail": "responsive-1024x768-overview.png"
+  },
+  {
+   "viewport": "1440x900",
+   "check": "无横向溢出(首页)",
+   "pass": true,
+   "detail": "1440"
+  },
+  {
+   "viewport": "1440x900",
+   "check": "无深色残留区域",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "1440x900",
+   "check": "数据标注可见",
+   "pass": true,
+   "detail": "模拟数据 · 非真实行情来源：模拟数据集 DemoDataProvider（seed=20261220）类型：模拟数据（非真实行情）范围：2023-01-03 "
+  },
+  {
+   "viewport": "1440x900",
+   "check": "图表不超出容器",
+   "pass": true,
+   "detail": "{'w': 558, 'cw': 558}"
+  },
+  {
+   "viewport": "1440x900",
+   "check": "桌面端侧栏常驻",
+   "pass": true,
+   "detail": "{'l': 0, 'r': 220, 'w': 220}"
+  },
+  {
+   "viewport": "1440x900",
+   "check": "桌面主内容不重叠",
+   "pass": true,
+   "detail": "({'l': 0, 'r': 220, 'w': 220}, {'l': 220, 'r': 1440, 'w': 1220})"
+  },
+  {
+   "viewport": "1440x900",
+   "check": "hash 路由生效 /overview",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/overview"
+  },
+  {
+   "viewport": "1440x900",
+   "check": "无横向溢出 /overview",
+   "pass": true,
+   "detail": "1440"
+  },
+  {
+   "viewport": "1440x900",
+   "check": "无深色残留 /overview",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "1440x900",
+   "check": "图表自适应 /overview",
+   "pass": true,
+   "detail": "{'w': 558, 'cw': 558}"
+  },
+  {
+   "viewport": "1440x900",
+   "check": "表格容器不撑开页面 /overview",
+   "pass": true,
+   "detail": "{'client': 558, 'scroll': 558}"
+  },
+  {
+   "viewport": "1440x900",
+   "check": "hash 路由生效 /terminal",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/terminal"
+  },
+  {
+   "viewport": "1440x900",
+   "check": "无横向溢出 /terminal",
+   "pass": true,
+   "detail": "1440"
+  },
+  {
+   "viewport": "1440x900",
+   "check": "无深色残留 /terminal",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "1440x900",
+   "check": "图表自适应 /terminal",
+   "pass": true,
+   "detail": "{'w': 1090, 'cw': 1090}"
+  },
+  {
+   "viewport": "1440x900",
+   "check": "图表自适应 /terminal",
+   "pass": true,
+   "detail": "{'w': 1090, 'cw': 1090}"
+  },
+  {
+   "viewport": "1440x900",
+   "check": "图表自适应 /terminal",
+   "pass": true,
+   "detail": "{'w': 68, 'cw': 68}"
+  },
+  {
+   "viewport": "1440x900",
+   "check": "图表自适应 /terminal",
+   "pass": true,
+   "detail": "{'w': 68, 'cw': 68}"
+  },
+  {
+   "viewport": "1440x900",
+   "check": "图表自适应 /terminal",
+   "pass": true,
+   "detail": "{'w': 1090, 'cw': 1090}"
+  },
+  {
+   "viewport": "1440x900",
+   "check": "图表自适应 /terminal",
+   "pass": true,
+   "detail": "{'w': 1090, 'cw': 1090}"
+  },
+  {
+   "viewport": "1440x900",
+   "check": "图表自适应 /terminal",
+   "pass": true,
+   "detail": "{'w': 68, 'cw': 68}"
+  },
+  {
+   "viewport": "1440x900",
+   "check": "hash 路由生效 /indicators",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/indicators"
+  },
+  {
+   "viewport": "1440x900",
+   "check": "无横向溢出 /indicators",
+   "pass": true,
+   "detail": "1440"
+  },
+  {
+   "viewport": "1440x900",
+   "check": "无深色残留 /indicators",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "1440x900",
+   "check": "图表自适应 /indicators",
+   "pass": true,
+   "detail": "{'w': 1158, 'cw': 1158}"
+  },
+  {
+   "viewport": "1440x900",
+   "check": "hash 路由生效 /strategies",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/strategies"
+  },
+  {
+   "viewport": "1440x900",
+   "check": "无横向溢出 /strategies",
+   "pass": true,
+   "detail": "1440"
+  },
+  {
+   "viewport": "1440x900",
+   "check": "无深色残留 /strategies",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "1440x900",
+   "check": "表格容器不撑开页面 /strategies",
+   "pass": true,
+   "detail": "{'client': 1158, 'scroll': 1158}"
+  },
+  {
+   "viewport": "1440x900",
+   "check": "下拉弹层不超屏",
+   "pass": true,
+   "detail": "{'l': 371, 'r': 809, 't': 251, 'b': 367}"
+  },
+  {
+   "viewport": "1440x900",
+   "check": "hash 路由生效 /performance",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/performance"
+  },
+  {
+   "viewport": "1440x900",
+   "check": "无横向溢出 /performance",
+   "pass": true,
+   "detail": "1440"
+  },
+  {
+   "viewport": "1440x900",
+   "check": "无深色残留 /performance",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "1440x900",
+   "check": "图表自适应 /performance",
+   "pass": true,
+   "detail": "{'w': 558, 'cw': 558}"
+  },
+  {
+   "viewport": "1440x900",
+   "check": "表格容器不撑开页面 /performance",
+   "pass": true,
+   "detail": "{'client': 558, 'scroll': 558}"
+  },
+  {
+   "viewport": "1440x900",
+   "check": "hash 路由生效 /sentiment",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/sentiment"
+  },
+  {
+   "viewport": "1440x900",
+   "check": "无横向溢出 /sentiment",
+   "pass": true,
+   "detail": "1440"
+  },
+  {
+   "viewport": "1440x900",
+   "check": "无深色残留 /sentiment",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "1440x900",
+   "check": "图表自适应 /sentiment",
+   "pass": true,
+   "detail": "{'w': 558, 'cw': 558}"
+  },
+  {
+   "viewport": "1440x900",
+   "check": "hash 路由生效 /data",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/data"
+  },
+  {
+   "viewport": "1440x900",
+   "check": "无横向溢出 /data",
+   "pass": true,
+   "detail": "1440"
+  },
+  {
+   "viewport": "1440x900",
+   "check": "无深色残留 /data",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "1440x900",
+   "check": "表格容器不撑开页面 /data",
+   "pass": true,
+   "detail": "{'client': 558, 'scroll': 558}"
+  },
+  {
+   "viewport": "1440x900",
+   "check": "表格容器不撑开页面 /data",
+   "pass": true,
+   "detail": "{'client': 558, 'scroll': 558}"
+  },
+  {
+   "viewport": "1440x900",
+   "check": "表格容器不撑开页面 /data",
+   "pass": true,
+   "detail": "{'client': 1158, 'scroll': 1158}"
+  },
+  {
+   "viewport": "1440x900",
+   "check": "hash 路由生效 /system",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/system"
+  },
+  {
+   "viewport": "1440x900",
+   "check": "无横向溢出 /system",
+   "pass": true,
+   "detail": "1440"
+  },
+  {
+   "viewport": "1440x900",
+   "check": "无深色残留 /system",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "1440x900",
+   "check": "表格容器不撑开页面 /system",
+   "pass": true,
+   "detail": "{'client': 558, 'scroll': 558}"
+  },
+  {
+   "viewport": "1440x900",
+   "check": "screenshot",
+   "pass": true,
+   "detail": "responsive-1440x900-overview.png"
+  },
+  {
+   "viewport": "1440x900",
+   "check": "screenshot",
+   "pass": true,
+   "detail": "responsive-1440x900-terminal.png"
+  },
+  {
+   "viewport": "720x360-landscape",
+   "check": "无横向溢出(首页)",
+   "pass": true,
+   "detail": "720"
+  },
+  {
+   "viewport": "720x360-landscape",
+   "check": "无深色残留区域",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "720x360-landscape",
+   "check": "数据标注可见",
+   "pass": true,
+   "detail": "模拟数据 · 非真实行情来源：模拟数据集 DemoDataProvider（seed=20261220）类型：模拟数据（非真实行情）范围：2023-01-03 "
+  },
+  {
+   "viewport": "720x360-landscape",
+   "check": "图表不超出容器",
+   "pass": true,
+   "detail": "{'w': 666, 'cw': 666}"
+  },
+  {
+   "viewport": "720x360-landscape",
+   "check": "手机端侧栏默认隐藏(在屏外)",
+   "pass": true,
+   "detail": "{'l': -230, 'r': 0, 'w': 230}"
+  },
+  {
+   "viewport": "720x360-landscape",
+   "check": "主内容不被导航遮挡",
+   "pass": true,
+   "detail": "{'l': 0, 'r': 720, 'w': 720}"
+  },
+  {
+   "viewport": "720x360-landscape",
+   "check": "汉堡菜单打开抽屉且抽屉不超屏",
+   "pass": true,
+   "detail": "{'l': 0, 'r': 230, 'w': 230}"
+  },
+  {
+   "viewport": "720x360-landscape",
+   "check": "抽屉打开状态",
+   "pass": true,
+   "detail": "shell drawer-open mobile"
+  },
+  {
+   "viewport": "720x360-landscape",
+   "check": "点击导航后自动关闭抽屉",
+   "pass": true,
+   "detail": "shell mobile"
+  },
+  {
+   "viewport": "720x360-landscape",
+   "check": "导航路由生效",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/terminal"
+  },
+  {
+   "viewport": "720x360-landscape",
+   "check": "hash 路由生效 /overview",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/overview"
+  },
+  {
+   "viewport": "720x360-landscape",
+   "check": "无横向溢出 /overview",
+   "pass": true,
+   "detail": "720"
+  },
+  {
+   "viewport": "720x360-landscape",
+   "check": "无深色残留 /overview",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "720x360-landscape",
+   "check": "图表自适应 /overview",
+   "pass": true,
+   "detail": "{'w': 666, 'cw': 666}"
+  },
+  {
+   "viewport": "720x360-landscape",
+   "check": "表格容器不撑开页面 /overview",
+   "pass": true,
+   "detail": "{'client': 666, 'scroll': 666}"
+  },
+  {
+   "viewport": "720x360-landscape",
+   "check": "hash 路由生效 /terminal",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/terminal"
+  },
+  {
+   "viewport": "720x360-landscape",
+   "check": "无横向溢出 /terminal",
+   "pass": true,
+   "detail": "720"
+  },
+  {
+   "viewport": "720x360-landscape",
+   "check": "无深色残留 /terminal",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "720x360-landscape",
+   "check": "图表自适应 /terminal",
+   "pass": true,
+   "detail": "{'w': 598, 'cw': 598}"
+  },
+  {
+   "viewport": "720x360-landscape",
+   "check": "图表自适应 /terminal",
+   "pass": true,
+   "detail": "{'w': 598, 'cw': 598}"
+  },
+  {
+   "viewport": "720x360-landscape",
+   "check": "图表自适应 /terminal",
+   "pass": true,
+   "detail": "{'w': 68, 'cw': 68}"
+  },
+  {
+   "viewport": "720x360-landscape",
+   "check": "图表自适应 /terminal",
+   "pass": true,
+   "detail": "{'w': 68, 'cw': 68}"
+  },
+  {
+   "viewport": "720x360-landscape",
+   "check": "图表自适应 /terminal",
+   "pass": true,
+   "detail": "{'w': 598, 'cw': 598}"
+  },
+  {
+   "viewport": "720x360-landscape",
+   "check": "图表自适应 /terminal",
+   "pass": true,
+   "detail": "{'w': 598, 'cw': 598}"
+  },
+  {
+   "viewport": "720x360-landscape",
+   "check": "图表自适应 /terminal",
+   "pass": true,
+   "detail": "{'w': 68, 'cw': 68}"
+  },
+  {
+   "viewport": "720x360-landscape",
+   "check": "hash 路由生效 /indicators",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/indicators"
+  },
+  {
+   "viewport": "720x360-landscape",
+   "check": "无横向溢出 /indicators",
+   "pass": true,
+   "detail": "720"
+  },
+  {
+   "viewport": "720x360-landscape",
+   "check": "无深色残留 /indicators",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "720x360-landscape",
+   "check": "图表自适应 /indicators",
+   "pass": true,
+   "detail": "{'w': 666, 'cw': 666}"
+  },
+  {
+   "viewport": "720x360-landscape",
+   "check": "hash 路由生效 /strategies",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/strategies"
+  },
+  {
+   "viewport": "720x360-landscape",
+   "check": "无横向溢出 /strategies",
+   "pass": true,
+   "detail": "720"
+  },
+  {
+   "viewport": "720x360-landscape",
+   "check": "无深色残留 /strategies",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "720x360-landscape",
+   "check": "表格容器不撑开页面 /strategies",
+   "pass": true,
+   "detail": "{'client': 666, 'scroll': 666}"
+  },
+  {
+   "viewport": "720x360-landscape",
+   "check": "手机端表单单列",
+   "pass": true,
+   "detail": "[666, 666, 666, 666, 666, 666, 666, 666, 666]"
+  },
+  {
+   "viewport": "720x360-landscape",
+   "check": "下拉弹层不超屏",
+   "pass": true,
+   "detail": "{'l': 27, 'r': 693, 't': 159, 'b': 275}"
+  },
+  {
+   "viewport": "720x360-landscape",
+   "check": "hash 路由生效 /performance",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/performance"
+  },
+  {
+   "viewport": "720x360-landscape",
+   "check": "无横向溢出 /performance",
+   "pass": true,
+   "detail": "720"
+  },
+  {
+   "viewport": "720x360-landscape",
+   "check": "无深色残留 /performance",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "720x360-landscape",
+   "check": "图表自适应 /performance",
+   "pass": true,
+   "detail": "{'w': 666, 'cw': 666}"
+  },
+  {
+   "viewport": "720x360-landscape",
+   "check": "表格容器不撑开页面 /performance",
+   "pass": true,
+   "detail": "{'client': 666, 'scroll': 666}"
+  },
+  {
+   "viewport": "720x360-landscape",
+   "check": "hash 路由生效 /sentiment",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/sentiment"
+  },
+  {
+   "viewport": "720x360-landscape",
+   "check": "无横向溢出 /sentiment",
+   "pass": true,
+   "detail": "720"
+  },
+  {
+   "viewport": "720x360-landscape",
+   "check": "无深色残留 /sentiment",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "720x360-landscape",
+   "check": "图表自适应 /sentiment",
+   "pass": true,
+   "detail": "{'w': 666, 'cw': 666}"
+  },
+  {
+   "viewport": "720x360-landscape",
+   "check": "hash 路由生效 /data",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/data"
+  },
+  {
+   "viewport": "720x360-landscape",
+   "check": "无横向溢出 /data",
+   "pass": true,
+   "detail": "720"
+  },
+  {
+   "viewport": "720x360-landscape",
+   "check": "无深色残留 /data",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "720x360-landscape",
+   "check": "表格容器不撑开页面 /data",
+   "pass": true,
+   "detail": "{'client': 666, 'scroll': 666}"
+  },
+  {
+   "viewport": "720x360-landscape",
+   "check": "表格容器不撑开页面 /data",
+   "pass": true,
+   "detail": "{'client': 666, 'scroll': 666}"
+  },
+  {
+   "viewport": "720x360-landscape",
+   "check": "表格容器不撑开页面 /data",
+   "pass": true,
+   "detail": "{'client': 666, 'scroll': 666}"
+  },
+  {
+   "viewport": "720x360-landscape",
+   "check": "hash 路由生效 /system",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/system"
+  },
+  {
+   "viewport": "720x360-landscape",
+   "check": "无横向溢出 /system",
+   "pass": true,
+   "detail": "720"
+  },
+  {
+   "viewport": "720x360-landscape",
+   "check": "无深色残留 /system",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "720x360-landscape",
+   "check": "表格容器不撑开页面 /system",
+   "pass": true,
+   "detail": "{'client': 666, 'scroll': 666}"
+  },
+  {
+   "viewport": "720x360-landscape",
+   "check": "screenshot",
+   "pass": true,
+   "detail": "responsive-720x360-landscape-overview.png"
+  },
+  {
+   "viewport": "844x390-landscape",
+   "check": "无横向溢出(首页)",
+   "pass": true,
+   "detail": "844"
+  },
+  {
+   "viewport": "844x390-landscape",
+   "check": "无深色残留区域",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "844x390-landscape",
+   "check": "数据标注可见",
+   "pass": true,
+   "detail": "模拟数据 · 非真实行情来源：模拟数据集 DemoDataProvider（seed=20261220）类型：模拟数据（非真实行情）范围：2023-01-03 "
+  },
+  {
+   "viewport": "844x390-landscape",
+   "check": "图表不超出容器",
+   "pass": true,
+   "detail": "{'w': 722, 'cw': 722}"
+  },
+  {
+   "viewport": "844x390-landscape",
+   "check": "平板默认侧栏折叠",
+   "pass": true,
+   "detail": "shell collapsed"
+  },
+  {
+   "viewport": "844x390-landscape",
+   "check": "平板可展开侧栏",
+   "pass": true,
+   "detail": "shell"
+  },
+  {
+   "viewport": "844x390-landscape",
+   "check": "平板主内容不重叠",
+   "pass": true,
+   "detail": "({'l': 0, 'r': 220, 'w': 220}, {'l': 220, 'r': 844, 'w': 624})"
+  },
+  {
+   "viewport": "844x390-landscape",
+   "check": "hash 路由生效 /overview",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/overview"
+  },
+  {
+   "viewport": "844x390-landscape",
+   "check": "无横向溢出 /overview",
+   "pass": true,
+   "detail": "844"
+  },
+  {
+   "viewport": "844x390-landscape",
+   "check": "无深色残留 /overview",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "844x390-landscape",
+   "check": "图表自适应 /overview",
+   "pass": true,
+   "detail": "{'w': 722, 'cw': 722}"
+  },
+  {
+   "viewport": "844x390-landscape",
+   "check": "表格容器不撑开页面 /overview",
+   "pass": true,
+   "detail": "{'client': 722, 'scroll': 722}"
+  },
+  {
+   "viewport": "844x390-landscape",
+   "check": "hash 路由生效 /terminal",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/terminal"
+  },
+  {
+   "viewport": "844x390-landscape",
+   "check": "无横向溢出 /terminal",
+   "pass": true,
+   "detail": "844"
+  },
+  {
+   "viewport": "844x390-landscape",
+   "check": "无深色残留 /terminal",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "844x390-landscape",
+   "check": "图表自适应 /terminal",
+   "pass": true,
+   "detail": "{'w': 654, 'cw': 654}"
+  },
+  {
+   "viewport": "844x390-landscape",
+   "check": "图表自适应 /terminal",
+   "pass": true,
+   "detail": "{'w': 654, 'cw': 654}"
+  },
+  {
+   "viewport": "844x390-landscape",
+   "check": "图表自适应 /terminal",
+   "pass": true,
+   "detail": "{'w': 68, 'cw': 68}"
+  },
+  {
+   "viewport": "844x390-landscape",
+   "check": "图表自适应 /terminal",
+   "pass": true,
+   "detail": "{'w': 68, 'cw': 68}"
+  },
+  {
+   "viewport": "844x390-landscape",
+   "check": "图表自适应 /terminal",
+   "pass": true,
+   "detail": "{'w': 654, 'cw': 654}"
+  },
+  {
+   "viewport": "844x390-landscape",
+   "check": "图表自适应 /terminal",
+   "pass": true,
+   "detail": "{'w': 654, 'cw': 654}"
+  },
+  {
+   "viewport": "844x390-landscape",
+   "check": "图表自适应 /terminal",
+   "pass": true,
+   "detail": "{'w': 68, 'cw': 68}"
+  },
+  {
+   "viewport": "844x390-landscape",
+   "check": "hash 路由生效 /indicators",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/indicators"
+  },
+  {
+   "viewport": "844x390-landscape",
+   "check": "无横向溢出 /indicators",
+   "pass": true,
+   "detail": "844"
+  },
+  {
+   "viewport": "844x390-landscape",
+   "check": "无深色残留 /indicators",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "844x390-landscape",
+   "check": "图表自适应 /indicators",
+   "pass": true,
+   "detail": "{'w': 722, 'cw': 722}"
+  },
+  {
+   "viewport": "844x390-landscape",
+   "check": "hash 路由生效 /strategies",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/strategies"
+  },
+  {
+   "viewport": "844x390-landscape",
+   "check": "无横向溢出 /strategies",
+   "pass": true,
+   "detail": "844"
+  },
+  {
+   "viewport": "844x390-landscape",
+   "check": "无深色残留 /strategies",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "844x390-landscape",
+   "check": "表格容器不撑开页面 /strategies",
+   "pass": true,
+   "detail": "{'client': 722, 'scroll': 722}"
+  },
+  {
+   "viewport": "844x390-landscape",
+   "check": "下拉弹层不超屏",
+   "pass": true,
+   "detail": "{'l': 213, 'r': 815, 't': 110, 'b': 226}"
+  },
+  {
+   "viewport": "844x390-landscape",
+   "check": "hash 路由生效 /performance",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/performance"
+  },
+  {
+   "viewport": "844x390-landscape",
+   "check": "无横向溢出 /performance",
+   "pass": true,
+   "detail": "844"
+  },
+  {
+   "viewport": "844x390-landscape",
+   "check": "无深色残留 /performance",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "844x390-landscape",
+   "check": "图表自适应 /performance",
+   "pass": true,
+   "detail": "{'w': 722, 'cw': 722}"
+  },
+  {
+   "viewport": "844x390-landscape",
+   "check": "表格容器不撑开页面 /performance",
+   "pass": true,
+   "detail": "{'client': 722, 'scroll': 722}"
+  },
+  {
+   "viewport": "844x390-landscape",
+   "check": "hash 路由生效 /sentiment",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/sentiment"
+  },
+  {
+   "viewport": "844x390-landscape",
+   "check": "无横向溢出 /sentiment",
+   "pass": true,
+   "detail": "844"
+  },
+  {
+   "viewport": "844x390-landscape",
+   "check": "无深色残留 /sentiment",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "844x390-landscape",
+   "check": "图表自适应 /sentiment",
+   "pass": true,
+   "detail": "{'w': 722, 'cw': 722}"
+  },
+  {
+   "viewport": "844x390-landscape",
+   "check": "hash 路由生效 /data",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/data"
+  },
+  {
+   "viewport": "844x390-landscape",
+   "check": "无横向溢出 /data",
+   "pass": true,
+   "detail": "844"
+  },
+  {
+   "viewport": "844x390-landscape",
+   "check": "无深色残留 /data",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "844x390-landscape",
+   "check": "表格容器不撑开页面 /data",
+   "pass": true,
+   "detail": "{'client': 722, 'scroll': 722}"
+  },
+  {
+   "viewport": "844x390-landscape",
+   "check": "表格容器不撑开页面 /data",
+   "pass": true,
+   "detail": "{'client': 722, 'scroll': 722}"
+  },
+  {
+   "viewport": "844x390-landscape",
+   "check": "表格容器不撑开页面 /data",
+   "pass": true,
+   "detail": "{'client': 722, 'scroll': 722}"
+  },
+  {
+   "viewport": "844x390-landscape",
+   "check": "hash 路由生效 /system",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/system"
+  },
+  {
+   "viewport": "844x390-landscape",
+   "check": "无横向溢出 /system",
+   "pass": true,
+   "detail": "844"
+  },
+  {
+   "viewport": "844x390-landscape",
+   "check": "无深色残留 /system",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "844x390-landscape",
+   "check": "表格容器不撑开页面 /system",
+   "pass": true,
+   "detail": "{'client': 722, 'scroll': 722}"
+  },
+  {
+   "viewport": "844x390-landscape",
+   "check": "screenshot",
+   "pass": true,
+   "detail": "responsive-844x390-landscape-overview.png"
+  },
+  {
+   "viewport": "360x800-portrait",
+   "check": "无横向溢出(首页)",
+   "pass": true,
+   "detail": "360"
+  },
+  {
+   "viewport": "360x800-portrait",
+   "check": "无深色残留区域",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "360x800-portrait",
+   "check": "数据标注可见",
+   "pass": true,
+   "detail": "模拟数据 · 非真实行情来源：模拟数据集 DemoDataProvider（seed=20261220）类型：模拟数据（非真实行情）范围：2023-01-03 "
+  },
+  {
+   "viewport": "360x800-portrait",
+   "check": "图表不超出容器",
+   "pass": true,
+   "detail": "{'w': 310, 'cw': 310}"
+  },
+  {
+   "viewport": "360x800-portrait",
+   "check": "手机端侧栏默认隐藏(在屏外)",
+   "pass": true,
+   "detail": "{'l': -264, 'r': 0, 'w': 264}"
+  },
+  {
+   "viewport": "360x800-portrait",
+   "check": "主内容不被导航遮挡",
+   "pass": true,
+   "detail": "{'l': 0, 'r': 360, 'w': 360}"
+  },
+  {
+   "viewport": "360x800-portrait",
+   "check": "汉堡菜单打开抽屉且抽屉不超屏",
+   "pass": true,
+   "detail": "{'l': 0, 'r': 264, 'w': 264}"
+  },
+  {
+   "viewport": "360x800-portrait",
+   "check": "抽屉打开状态",
+   "pass": true,
+   "detail": "shell drawer-open mobile"
+  },
+  {
+   "viewport": "360x800-portrait",
+   "check": "点击导航后自动关闭抽屉",
+   "pass": true,
+   "detail": "shell mobile"
+  },
+  {
+   "viewport": "360x800-portrait",
+   "check": "导航路由生效",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/terminal"
+  },
+  {
+   "viewport": "360x800-portrait",
+   "check": "hash 路由生效 /overview",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/overview"
+  },
+  {
+   "viewport": "360x800-portrait",
+   "check": "无横向溢出 /overview",
+   "pass": true,
+   "detail": "360"
+  },
+  {
+   "viewport": "360x800-portrait",
+   "check": "无深色残留 /overview",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "360x800-portrait",
+   "check": "图表自适应 /overview",
+   "pass": true,
+   "detail": "{'w': 310, 'cw': 310}"
+  },
+  {
+   "viewport": "360x800-portrait",
+   "check": "表格容器不撑开页面 /overview",
+   "pass": true,
+   "detail": "{'client': 310, 'scroll': 480}"
+  },
+  {
+   "viewport": "360x800-portrait",
+   "check": "hash 路由生效 /terminal",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/terminal"
+  },
+  {
+   "viewport": "360x800-portrait",
+   "check": "无横向溢出 /terminal",
+   "pass": true,
+   "detail": "360"
+  },
+  {
+   "viewport": "360x800-portrait",
+   "check": "无深色残留 /terminal",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "360x800-portrait",
+   "check": "图表自适应 /terminal",
+   "pass": true,
+   "detail": "{'w': 242, 'cw': 242}"
+  },
+  {
+   "viewport": "360x800-portrait",
+   "check": "图表自适应 /terminal",
+   "pass": true,
+   "detail": "{'w': 242, 'cw': 242}"
+  },
+  {
+   "viewport": "360x800-portrait",
+   "check": "图表自适应 /terminal",
+   "pass": true,
+   "detail": "{'w': 68, 'cw': 68}"
+  },
+  {
+   "viewport": "360x800-portrait",
+   "check": "图表自适应 /terminal",
+   "pass": true,
+   "detail": "{'w': 68, 'cw': 68}"
+  },
+  {
+   "viewport": "360x800-portrait",
+   "check": "图表自适应 /terminal",
+   "pass": true,
+   "detail": "{'w': 242, 'cw': 242}"
+  },
+  {
+   "viewport": "360x800-portrait",
+   "check": "图表自适应 /terminal",
+   "pass": true,
+   "detail": "{'w': 242, 'cw': 242}"
+  },
+  {
+   "viewport": "360x800-portrait",
+   "check": "图表自适应 /terminal",
+   "pass": true,
+   "detail": "{'w': 68, 'cw': 68}"
+  },
+  {
+   "viewport": "360x800-portrait",
+   "check": "hash 路由生效 /indicators",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/indicators"
+  },
+  {
+   "viewport": "360x800-portrait",
+   "check": "无横向溢出 /indicators",
+   "pass": true,
+   "detail": "360"
+  },
+  {
+   "viewport": "360x800-portrait",
+   "check": "无深色残留 /indicators",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "360x800-portrait",
+   "check": "图表自适应 /indicators",
+   "pass": true,
+   "detail": "{'w': 310, 'cw': 310}"
+  },
+  {
+   "viewport": "360x800-portrait",
+   "check": "hash 路由生效 /strategies",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/strategies"
+  },
+  {
+   "viewport": "360x800-portrait",
+   "check": "无横向溢出 /strategies",
+   "pass": true,
+   "detail": "360"
+  },
+  {
+   "viewport": "360x800-portrait",
+   "check": "无深色残留 /strategies",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "360x800-portrait",
+   "check": "表格容器不撑开页面 /strategies",
+   "pass": true,
+   "detail": "{'client': 310, 'scroll': 480}"
+  },
+  {
+   "viewport": "360x800-portrait",
+   "check": "手机端表单单列",
+   "pass": true,
+   "detail": "[310, 310, 310, 310, 310, 310, 310, 310, 310]"
+  },
+  {
+   "viewport": "360x800-portrait",
+   "check": "下拉弹层不超屏",
+   "pass": true,
+   "detail": "{'l': 25, 'r': 335, 't': 370, 'b': 486}"
+  },
+  {
+   "viewport": "360x800-portrait",
+   "check": "hash 路由生效 /performance",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/performance"
+  },
+  {
+   "viewport": "360x800-portrait",
+   "check": "无横向溢出 /performance",
+   "pass": true,
+   "detail": "360"
+  },
+  {
+   "viewport": "360x800-portrait",
+   "check": "无深色残留 /performance",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "360x800-portrait",
+   "check": "图表自适应 /performance",
+   "pass": true,
+   "detail": "{'w': 310, 'cw': 310}"
+  },
+  {
+   "viewport": "360x800-portrait",
+   "check": "表格容器不撑开页面 /performance",
+   "pass": true,
+   "detail": "{'client': 310, 'scroll': 480}"
+  },
+  {
+   "viewport": "360x800-portrait",
+   "check": "hash 路由生效 /sentiment",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/sentiment"
+  },
+  {
+   "viewport": "360x800-portrait",
+   "check": "无横向溢出 /sentiment",
+   "pass": true,
+   "detail": "360"
+  },
+  {
+   "viewport": "360x800-portrait",
+   "check": "无深色残留 /sentiment",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "360x800-portrait",
+   "check": "图表自适应 /sentiment",
+   "pass": true,
+   "detail": "{'w': 310, 'cw': 310}"
+  },
+  {
+   "viewport": "360x800-portrait",
+   "check": "hash 路由生效 /data",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/data"
+  },
+  {
+   "viewport": "360x800-portrait",
+   "check": "无横向溢出 /data",
+   "pass": true,
+   "detail": "360"
+  },
+  {
+   "viewport": "360x800-portrait",
+   "check": "无深色残留 /data",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "360x800-portrait",
+   "check": "表格容器不撑开页面 /data",
+   "pass": true,
+   "detail": "{'client': 310, 'scroll': 480}"
+  },
+  {
+   "viewport": "360x800-portrait",
+   "check": "表格容器不撑开页面 /data",
+   "pass": true,
+   "detail": "{'client': 310, 'scroll': 480}"
+  },
+  {
+   "viewport": "360x800-portrait",
+   "check": "表格容器不撑开页面 /data",
+   "pass": true,
+   "detail": "{'client': 310, 'scroll': 480}"
+  },
+  {
+   "viewport": "360x800-portrait",
+   "check": "hash 路由生效 /system",
+   "pass": true,
+   "detail": "http://127.0.0.1:3000/#/system"
+  },
+  {
+   "viewport": "360x800-portrait",
+   "check": "无横向溢出 /system",
+   "pass": true,
+   "detail": "360"
+  },
+  {
+   "viewport": "360x800-portrait",
+   "check": "无深色残留 /system",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "viewport": "360x800-portrait",
+   "check": "表格容器不撑开页面 /system",
+   "pass": true,
+   "detail": "{'client': 310, 'scroll': 480}"
+  },
+  {
+   "viewport": "360x800-portrait",
+   "check": "screenshot",
+   "pass": true,
+   "detail": "responsive-360x800-portrait-overview.png"
+  },
+  {
+   "viewport": "flow",
+   "check": "个股终端 K 线与控件渲染",
+   "pass": true,
+   "detail": "canvas=7, buttons=3"
+  },
+  {
+   "viewport": "flow",
+   "check": "指标参数输入控件",
+   "pass": true,
+   "detail": "2"
+  },
+  {
+   "viewport": "flow",
+   "check": "调整指标参数后曲线可用",
+   "pass": true,
+   "detail": "period=20"
+  },
+  {
+   "viewport": "flow",
+   "check": "策略回测按钮存在",
+   "pass": true,
+   "detail": "1"
+  },
+  {
+   "viewport": "flow",
+   "check": "策略回测可运行并出结果",
+   "pass": true,
+   "detail": " | 夏普 | \t | 最大回撤 | \t | 时间 | 30c96194d24dca2f | \t | 600519 | \t | ma_cross | \t | -0.156805 | \t | -0.3146 | \t | -0.289765 | \t | 2026-12-20 14:44:15.80263 | 数据来源：模拟数据集 DemoDataProvider（seed=20261220） ｜ 数据类型：模拟数据（非真实行情） ｜ 时间范围：2023-01-03 ~ 2026-12-18 ｜ 更新时间：2026-12-20T00:00:00+00:00 ｜ 仅用于历史研究，不涉及真实资金交易"
+  },
+  {
+   "viewport": "flow",
+   "check": "绩效指标卡渲染",
+   "pass": true,
+   "detail": "7 cards; Q | QuantLab Pro | 市场总览 | 个股行情终端 | 技术指标研究 | 策略研究中心 | 绩效分析 | 市场情绪分析 | 数据管理中心 | 系统管理 | 个人研究与求职展示作品 | 非实盘交易系统 · 数据演示版 | ☰ | 绩效分析 | 加载中 · 数据源 | 模拟数据 · 非真实行情 | 来源：模拟数据集 DemoData"
+  },
+  {
+   "viewport": "flow",
+   "check": "交易明细与报告导出可用",
+   "pass": true,
+   "detail": "Q | QuantLab Pro | 市场总览 | 个股行情终端 | 技术指标研究 | 策略研究中心 | 绩效分析 | 市场情绪分析 | 数据管理中心 | 系统管理 | 个人研究与求职展示作品 | 非实盘交易系统 · 数据演示版 | ☰ | 绩效分析 | 加载中 · 数据源 | 模拟数据 · 非真实行情 | 来源：模拟数据集 DemoDataProvider（seed=202612"
+  },
+  {
+   "viewport": "flow",
+   "check": "绩效页可交互元素",
+   "pass": true,
+   "detail": 13
+  },
+  {
+   "viewport": "flow",
+   "check": "CSV 报告导出",
+   "pass": true,
+   "detail": "30c96194d24dca2f.csv"
+  },
+  {
+   "viewport": "flow",
+   "check": "HTML 报告导出",
+   "pass": true,
+   "detail": "['', 'http://127.0.0.1:3000/api/analytics/report/30c96194d24dca2f?format=html', 'http://127.0.0.1:3000/api/analytics/report/30c96194d24dca2f?format=html']"
+  }
+ ]
+}
